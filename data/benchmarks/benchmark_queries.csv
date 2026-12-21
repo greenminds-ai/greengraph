@@ -1,0 +1,1001 @@
+id,language,difficulty,query,reference_activity,isic_category
+1,en,easy,fishmeal fish oil production,"fishmeal and fish oil production, 63-65% protein, from fresh anchovy and fish residues","Processing and preserving of fish, crustaceans and molluscs"
+2,en,medium,marine protein concentrate manufacturing,"fishmeal and fish oil production, 63-65% protein, from fresh anchovy and fish residues","Processing and preserving of fish, crustaceans and molluscs"
+3,en,hard,"FMFO production from fresh anchovy by-products, 63-65% CP, enzymatic hydrolysis residue valorization","fishmeal and fish oil production, 63-65% protein, from fresh anchovy and fish residues","Processing and preserving of fish, crustaceans and molluscs"
+4,en,very hard,aquafeed formulation for sustainable aquaculture nutrition,"fishmeal and fish oil production, 63-65% protein, from fresh anchovy and fish residues","Processing and preserving of fish, crustaceans and molluscs"
+5,en,easy,aluminium sheet rolling,"sheet rolling, aluminium",Manufacture of basic precious and other non-ferrous metals
+6,en,medium,aluminum foil rolling,"sheet rolling, aluminium",Manufacture of basic precious and other non-ferrous metals
+7,en,hard,Al rolling mill 1xxx-8xxx series AW aluminium gauge reduction,"sheet rolling, aluminium",Manufacture of basic precious and other non-ferrous metals
+8,en,very hard,lightweight heat exchangers for electric vehicle thermal management,"sheet rolling, aluminium",Manufacture of basic precious and other non-ferrous metals
+9,en,easy,spelt grain organic,"market for spelt grain, organic","Growing of cereals (except rice), leguminous crops and oil seeds"
+10,en,medium,organic spelled cereal trade,"market for spelt grain, organic","Growing of cereals (except rice), leguminous crops and oil seeds"
+11,en,hard,organic Triticum spelta cultivation system boundary market stage,"market for spelt grain, organic","Growing of cereals (except rice), leguminous crops and oil seeds"
+12,en,very hard,ancient grain inputs for gluten-free baking formulations,"market for spelt grain, organic","Growing of cereals (except rice), leguminous crops and oil seeds"
+13,en,easy,1-naphthylacetic acid,market for 1-naphthylacetic acid,Manufacture of basic chemicals
+14,en,medium,synthesis of 1-naphthaleneacetic acid,market for 1-naphthylacetic acid,Manufacture of basic chemicals
+15,en,hard,1-Naphthylacetic acid synthesis CAS 86-87-3 C10H9COOH auxin precursor market LCA inventory,market for 1-naphthylacetic acid,Manufacture of basic chemicals
+16,en,very hard,auxin analogs in horticultural propagation and fruit set enhancement,market for 1-naphthylacetic acid,Manufacture of basic chemicals
+17,en,easy,photovoltaic panel silicon wafer,"market for photovoltaic panel, single-Si wafer",Manufacture of electronic components and boards
+18,en,medium,solar module manufacturing single-crystal silicon,"market for photovoltaic panel, single-Si wafer",Manufacture of electronic components and boards
+19,en,hard,monocrystalline silicon wafer PV module assembly BOS integration,"market for photovoltaic panel, single-Si wafer",Manufacture of electronic components and boards
+20,en,very hard,monocrystalline solar module manufacturing for renewable energy systems,"market for photovoltaic panel, single-Si wafer",Manufacture of electronic components and boards
+21,en,easy,bronze casting,"market for casting, bronze",Casting of non-ferrous metals
+22,en,medium,bronze alloy molding process,"market for casting, bronze",Casting of non-ferrous metals
+23,en,hard,Cu-Sn alloy sand mold casting process,"market for casting, bronze",Casting of non-ferrous metals
+24,en,very hard,precision bearing housings for aerospace components,"market for casting, bronze",Casting of non-ferrous metals
+25,en,easy,pea seed organic,"market for pea seed, organic, for sowing",Seed processing for propagation
+26,en,medium,organic pea seed supply,"market for pea seed, organic, for sowing",Seed processing for propagation
+27,en,hard,organic Pisum sativum seed propagation supply chain LCA,"market for pea seed, organic, for sowing",Seed processing for propagation
+28,en,very hard,nitrogen-fixing cover crop inputs for regenerative agriculture systems,"market for pea seed, organic, for sowing",Seed processing for propagation
+29,en,easy,auxiliary heating unit electric,"market for auxiliary heating unit, electric, 5kW","Manufacture of ovens, furnaces and furnace burners"
+30,en,medium,electric backup heater 5kW,"market for auxiliary heating unit, electric, 5kW","Manufacture of ovens, furnaces and furnace burners"
+31,en,hard,"electric auxiliary heating module market 5kW, resistive heating element production, IEC 60730 compliant control units, HVAC supplementary thermal device manufacturing","market for auxiliary heating unit, electric, 5kW","Manufacture of ovens, furnaces and furnace burners"
+32,en,very hard,electric space heater thermal management components,"market for auxiliary heating unit, electric, 5kW","Manufacture of ovens, furnaces and furnace burners"
+33,en,easy,chicken production,chicken production,Raising of poultry
+34,en,medium,poultry farming,chicken production,Raising of poultry
+35,en,hard,broiler poultry farming feed conversion ratio FCR nitrogen excretion kg NH3 emission,chicken production,Raising of poultry
+36,en,very hard,poultry-derived protein sources for functional food formulations,chicken production,Raising of poultry
+37,en,easy,sewage sludge treatment,"treatment of sewage sludge, 70% water, WWT, WW from LCD production, municipal incineration",Treatment and disposal of non-hazardous waste
+38,en,medium,sludge processing wastewater incineration,"treatment of sewage sludge, 70% water, WWT, WW from LCD production, municipal incineration",Treatment and disposal of non-hazardous waste
+39,en,hard,sewage sludge dewatering 70% TS activated sludge WWTP LCD effluent municipal solid waste incineration MSWI,"treatment of sewage sludge, 70% water, WWT, WW from LCD production, municipal incineration",Treatment and disposal of non-hazardous waste
+40,en,very hard,nutrient recovery for agricultural soil amendment from industrial organic waste streams,"treatment of sewage sludge, 70% water, WWT, WW from LCD production, municipal incineration",Treatment and disposal of non-hazardous waste
+41,en,easy,steel turning conventional,"steel turning, primarily dressing, conventional",Treatment and coating of metals; machining
+42,en,medium,metal lathe machining conventional,"steel turning, primarily dressing, conventional",Treatment and coating of metals; machining
+43,en,hard,CNC lathe machining steel alloy AISI 1045 conventional dressing turning operation,"steel turning, primarily dressing, conventional",Treatment and coating of metals; machining
+44,en,very hard,precision-machined components for aerospace hydraulic actuators,"steel turning, primarily dressing, conventional",Treatment and coating of metals; machining
+45,en,easy,helicopter production,helicopter production,Manufacture of air and spacecraft and related machinery
+46,en,medium,rotary wing aircraft manufacturing,helicopter production,Manufacture of air and spacecraft and related machinery
+47,en,hard,aerospace composite layup assembly FAA Part 27 rotorcraft manufacturing,helicopter production,Manufacture of air and spacecraft and related machinery
+48,en,very hard,rotorcraft airframe manufacturing materials,helicopter production,Manufacture of air and spacecraft and related machinery
+49,en,easy,bamboo pole,market for bamboo pole,"Manufacture of products of wood, cork, straw and plaiting materials"
+50,en,medium,bamboo stalk supply,market for bamboo pole,"Manufacture of products of wood, cork, straw and plaiting materials"
+51,en,hard,renewable lignocellulosic biomass supply bamboo culm harvesting cradle-to-gate,market for bamboo pole,"Manufacture of products of wood, cork, straw and plaiting materials"
+52,en,very hard,natural fiber reinforcement for biodegradable composite panels,market for bamboo pole,"Manufacture of products of wood, cork, straw and plaiting materials"
+53,en,easy,maize flour,market for maize flour,Manufacture of grain mill products
+54,en,medium,cornmeal supply chain,market for maize flour,Manufacture of grain mill products
+55,en,hard,maize flour milling unit process AFI maize starch extraction LCA,market for maize flour,Manufacture of grain mill products
+56,en,very hard,gluten-free bakery ingredient supply chain,market for maize flour,Manufacture of grain mill products
+57,en,easy,organic Rankine cycle co-generation,"market for heat and power co-generation unit, organic Rankine cycle, 1400kW thermal, building",Construction of utility projects
+58,en,medium,combined heat and power system organic Rankine,"market for heat and power co-generation unit, organic Rankine cycle, 1400kW thermal, building",Construction of utility projects
+59,en,hard,ORC cogeneration system 1400 kWth trigeneration building CHP organic Rankine cycle,"market for heat and power co-generation unit, organic Rankine cycle, 1400kW thermal, building",Construction of utility projects
+60,en,very hard,high-efficiency district heating systems with waste heat recovery,"market for heat and power co-generation unit, organic Rankine cycle, 1400kW thermal, building",Construction of utility projects
+61,en,easy,wastewater treatment particle board,"treatment of wastewater from particle board production, wastewater treatment",Sewerage
+62,en,medium,particle board effluent processing,"treatment of wastewater from particle board production, wastewater treatment",Sewerage
+63,en,hard,MBP effluent biotreatment activated sludge COD BOD removal,"treatment of wastewater from particle board production, wastewater treatment",Sewerage
+64,en,very hard,formaldehyde emission control in engineered wood panel manufacturing,"treatment of wastewater from particle board production, wastewater treatment",Sewerage
+65,en,easy,aluminium alloy production,"aluminium alloy production, AlMg3",Manufacture of basic precious and other non-ferrous metals
+66,en,medium,magnesium aluminum alloy manufacturing,"aluminium alloy production, AlMg3",Manufacture of basic precious and other non-ferrous metals
+67,en,hard,AlMg3 wrought alloy casting secondary smelting electrometallurgical process,"aluminium alloy production, AlMg3",Manufacture of basic precious and other non-ferrous metals
+68,en,very hard,lightweight structural components in aerospace manufacturing,"aluminium alloy production, AlMg3",Manufacture of basic precious and other non-ferrous metals
+69,en,easy,cooling energy -45 °C,"market for cooling energy, at -45 °C",Steam and air conditioning supply
+70,en,medium,industrial refrigeration -45°C,"market for cooling energy, at -45 °C",Steam and air conditioning supply
+71,en,hard,cryogenic refrigeration demand -45°C enthalpy load vapor-compression cycle,"market for cooling energy, at -45 °C",Steam and air conditioning supply
+72,en,very hard,cryogenic preservation systems for biological samples,"market for cooling energy, at -45 °C",Steam and air conditioning supply
+73,en,easy,liquefied petroleum gas import,"liquefied petroleum gas, import from RoW",Manufacture of refined petroleum products
+74,en,medium,imported propane fuel,"liquefied petroleum gas, import from RoW",Manufacture of refined petroleum products
+75,en,hard,LPG supply chain RoW import terminal distribution C3H8/C4H10 composite fuel,"liquefied petroleum gas, import from RoW",Manufacture of refined petroleum products
+76,en,very hard,residential cooking fuel supply chains in emerging markets,"liquefied petroleum gas, import from RoW",Manufacture of refined petroleum products
+77,en,easy,waste wood residues,"market for residues, MSWI-WWT-SLF, waste wood, untreated",Treatment and disposal of non-hazardous waste
+78,en,medium,bioenergy feedstock untreated wood residues,"market for residues, MSWI-WWT-SLF, waste wood, untreated",Treatment and disposal of non-hazardous waste
+79,en,hard,MSWI bottom ash valorization untreated lignocellulosic waste wood residue market,"market for residues, MSWI-WWT-SLF, waste wood, untreated",Treatment and disposal of non-hazardous waste
+80,en,very hard,biogenic carbon input for second-generation bioenergy carriers,"market for residues, MSWI-WWT-SLF, waste wood, untreated",Treatment and disposal of non-hazardous waste
+81,en,easy,landed tuna marine fish,landed tuna to generic market for marine fish,Marine fishing
+82,en,medium,fresh tuna supply marine fish distribution,landed tuna to generic market for marine fish,Marine fishing
+83,en,hard,marine capture fisheries tuna landing to wholesale distribution node,landed tuna to generic market for marine fish,Marine fishing
+84,en,very hard,high-protein marine-derived ingredients for aquafeed formulation,landed tuna to generic market for marine fish,Marine fishing
+85,en,easy,glyoxal production,glyoxal production,Manufacture of basic chemicals
+86,en,medium,dialdehyde synthesis,glyoxal production,Manufacture of basic chemicals
+87,en,hard,aqueous ethanedial synthesis via formaldehyde oxidation,glyoxal production,Manufacture of basic chemicals
+88,en,very hard,crosslinking agents for textile resin finishing,glyoxal production,Manufacture of basic chemicals
+89,en,easy,slaughterhouse waste rendering,"treatment of slaughterhouse waste, rendering",Processing and preserving of meat
+90,en,medium,animal byproduct processing,"treatment of slaughterhouse waste, rendering",Processing and preserving of meat
+91,en,hard,animal by-product processing AND thermal hydrolysis AND TME regulation AND offal valorization,"treatment of slaughterhouse waste, rendering",Processing and preserving of meat
+92,en,very hard,animal-derived protein meal for aquaculture feed formulations,"treatment of slaughterhouse waste, rendering",Processing and preserving of meat
+93,en,easy,copper leach residue,market for leach residue from copper production,Manufacture of basic precious and other non-ferrous metals
+94,en,medium,copper extraction tailings,market for leach residue from copper production,Manufacture of basic precious and other non-ferrous metals
+95,en,hard,hydrometallurgical Cu extraction leach residue market waste streams,market for leach residue from copper production,Manufacture of basic precious and other non-ferrous metals
+96,en,very hard,circuit board manufacturing raw material recovery,market for leach residue from copper production,Manufacture of basic precious and other non-ferrous metals
+97,en,easy,natural gas boiler heat,"heat production, natural gas, at boiler atm. low-NOx condensing non-modulating <100kW",Steam and air conditioning supply
+98,en,medium,natural gas heating boiler low emission,"heat production, natural gas, at boiler atm. low-NOx condensing non-modulating <100kW",Steam and air conditioning supply
+99,en,hard,low-NOx condensing gas-fired boiler <100kW non-modulating thermal energy generation,"heat production, natural gas, at boiler atm. low-NOx condensing non-modulating <100kW",Steam and air conditioning supply
+100,en,very hard,residential space heating systems with ultra-low emission combustion technology,"heat production, natural gas, at boiler atm. low-NOx condensing non-modulating <100kW",Steam and air conditioning supply
+101,en,easy,potassium fertiliser K2O,"market group for inorganic potassium fertiliser, as K2O",Support activities for crop production
+102,en,medium,potassium salt fertilizer production,"market group for inorganic potassium fertiliser, as K2O",Support activities for crop production
+103,en,hard,potassium chloride KCl inorganic fert synthesis market group LCI,"market group for inorganic potassium fertiliser, as K2O",Support activities for crop production
+104,en,very hard,potassium nutrient supply for high-yield cereal crop cultivation,"market group for inorganic potassium fertiliser, as K2O",Support activities for crop production
+105,en,easy,hard coal power plant construction,"hard coal power plant construction, 500MW",Construction of utility projects
+106,en,medium,bituminous coal energy facility build 500 megawatt,"hard coal power plant construction, 500MW",Construction of utility projects
+107,en,hard,500 MW bituminous coal-fired power plant EPC scope LCA,"hard coal power plant construction, 500MW",Construction of utility projects
+108,en,very hard,baseload electricity infrastructure for thermal generation,"hard coal power plant construction, 500MW",Construction of utility projects
+109,en,easy,waste plastic recycling,"waste plastic, consumer electronics, for recycling, unsorted, Recycled Content cut-off",Unknown
+110,en,medium,electronic plastic scrap recycling,"waste plastic, consumer electronics, for recycling, unsorted, Recycled Content cut-off",Unknown
+111,en,hard,"WEEE polymer waste recycling, unsorted post-consumer streams, cut-off system model, ReCiPe midpoint impact assessment","waste plastic, consumer electronics, for recycling, unsorted, Recycled Content cut-off",Unknown
+112,en,very hard,post-consumer polymer recovery for electronic housing components in circular economy models,"waste plastic, consumer electronics, for recycling, unsorted, Recycled Content cut-off",Unknown
+113,en,easy,polyphenylene sulfide production,polyphenylene sulfide production,Manufacture of plastics and synthetic rubber in primary forms
+114,en,medium,PPS polymer synthesis,polyphenylene sulfide production,Manufacture of plastics and synthetic rubber in primary forms
+115,en,hard,PPS polymerization via nucleophilic aromatic substitution resin synthesis,polyphenylene sulfide production,Manufacture of plastics and synthetic rubber in primary forms
+116,en,very hard,high-performance thermoplastic composites for aerospace electronics housing,polyphenylene sulfide production,Manufacture of plastics and synthetic rubber in primary forms
+117,en,easy,power saw,"market for power saw, without catalytic converter",Manufacture of power-driven hand tools
+118,en,medium,electric saw supply,"market for power saw, without catalytic converter",Manufacture of power-driven hand tools
+119,en,hard,non-catalytic reciprocating saw assembly market LCIA,"market for power saw, without catalytic converter",Manufacture of power-driven hand tools
+120,en,very hard,portable timber processing tools for construction site emissions modeling,"market for power saw, without catalytic converter",Manufacture of power-driven hand tools
+121,en,easy,white cabbage organic,"market for white cabbage, organic","Growing of vegetables and melons, roots and tubers"
+122,en,medium,organic green cabbage supply,"market for white cabbage, organic","Growing of vegetables and melons, roots and tubers"
+123,en,hard,Brassica oleracea capitata alba OP organic cultivation system,"market for white cabbage, organic","Growing of vegetables and melons, roots and tubers"
+124,en,very hard,fermentation substrate for plant-based probiotic food formulations,"market for white cabbage, organic","Growing of vegetables and melons, roots and tubers"
+125,en,easy,sewage sludge ammonium paratungstate,"market for sewage sludge, 70% water, WWT, WW from ammonium paratungstate production",Treatment and disposal of non-hazardous waste
+126,en,medium,treated biosolids from tungsten processing,"market for sewage sludge, 70% water, WWT, WW from ammonium paratungstate production",Treatment and disposal of non-hazardous waste
+127,en,hard,sewage sludge dewatering 70% moisture WWT ammonium paratungstate production wastewater treatment,"market for sewage sludge, 70% water, WWT, WW from ammonium paratungstate production",Treatment and disposal of non-hazardous waste
+128,en,very hard,rare metal hydrometallurgy wastewater treatment residuals for refractory metal recovery,"market for sewage sludge, 70% water, WWT, WW from ammonium paratungstate production",Treatment and disposal of non-hazardous waste
+129,en,easy,fishmeal plant construction,fishmeal and fish oil plant construction and maintenance,Construction of other civil engineering projects
+130,en,medium,marine protein facility building upkeep,fishmeal and fish oil plant construction and maintenance,Construction of other civil engineering projects
+131,en,hard,marine protein processing facility EPC maintenance AND structural steel fabrication AND ISO 14001 compliance,fishmeal and fish oil plant construction and maintenance,Construction of other civil engineering projects
+132,en,very hard,aquafeed ingredient supply chain infrastructure for sustainable aquaculture systems,fishmeal and fish oil plant construction and maintenance,Construction of other civil engineering projects
+133,en,easy,waste polyethylene terephthalate recycling,"market for waste polyethylene terephthalate, for recycling, unsorted",Collection of non-hazardous waste
+134,en,medium,recycled PET plastic collection,"market for waste polyethylene terephthalate, for recycling, unsorted",Collection of non-hazardous waste
+135,en,hard,"post-consumer PET waste stream recycling market, unsorted bales, rPET feedstock recovery","market for waste polyethylene terephthalate, for recycling, unsorted",Collection of non-hazardous waste
+136,en,very hard,transparent beverage container recycling feedstock,"market for waste polyethylene terephthalate, for recycling, unsorted",Collection of non-hazardous waste
+137,en,easy,used silencer treatment steel,"treatment of used silencer, steel, DN 315, 50 mm",Materials recovery
+138,en,medium,recycling steel exhaust muffler,"treatment of used silencer, steel, DN 315, 50 mm",Materials recovery
+139,en,hard,end-of-life management silencer steel DN 315 waste gas aftertreatment system mechanical dismantling,"treatment of used silencer, steel, DN 315, 50 mm",Materials recovery
+140,en,very hard,exhaust system end-of-life processing for heavy-duty vehicle emission control components,"treatment of used silencer, steel, DN 315, 50 mm",Materials recovery
+141,en,easy,bottom ash MSWI LCD waste water,"market for bottom ash, MSWI-WWT, WW from LCD production",Treatment and disposal of non-hazardous waste
+142,en,medium,municipal solid waste incineration ash recovery,"market for bottom ash, MSWI-WWT, WW from LCD production",Treatment and disposal of non-hazardous waste
+143,en,hard,municipal solid waste incineration bottom ash aqueous effluent treatment LCD manufacturing wastewater,"market for bottom ash, MSWI-WWT, WW from LCD production",Treatment and disposal of non-hazardous waste
+144,en,very hard,secondary construction aggregates derived from municipal solid waste incineration residues for urban infrastructure rehabilitation,"market for bottom ash, MSWI-WWT, WW from LCD production",Treatment and disposal of non-hazardous waste
+145,en,easy,tempering flat glass,"market for tempering, flat glass",Manufacture of glass and glass products
+146,en,medium,processed flat glass market,"market for tempering, flat glass",Manufacture of glass and glass products
+147,en,hard,float glass tempering furnace annealing toughening process SGS EN 12150,"market for tempering, flat glass",Manufacture of glass and glass products
+148,en,very hard,thermal strengthened glazing for architectural safety façades,"market for tempering, flat glass",Manufacture of glass and glass products
+149,en,easy,EUR flat pallet,market for EUR-flat pallet,Manufacture of wooden containers
+150,en,medium,European flatwood pallet trade,market for EUR-flat pallet,Manufacture of wooden containers
+151,en,hard,EUR-pallet flatwood substrate supply chain LCA,market for EUR-flat pallet,Manufacture of wooden containers
+152,en,very hard,intermodal freight transport packaging solutions,market for EUR-flat pallet,Manufacture of wooden containers
+153,en,easy,peanut production,peanut production,"Growing of cereals (except rice), leguminous crops and oil seeds"
+154,en,medium,groundnut cultivation,peanut production,"Growing of cereals (except rice), leguminous crops and oil seeds"
+155,en,hard,Arachis hypogaea cultivation agrochemical input LCA inventory,peanut production,"Growing of cereals (except rice), leguminous crops and oil seeds"
+156,en,very hard,legume-based protein isolate supply chain for plant-based meat analogues,peanut production,"Growing of cereals (except rice), leguminous crops and oil seeds"
+157,en,easy,sulfidic tailings zinc lead,"market for sulfidic tailings, from zinc-lead mine operation",Treatment and disposal of hazardous waste
+158,en,medium,zinc-lead mining waste disposal,"market for sulfidic tailings, from zinc-lead mine operation",Treatment and disposal of hazardous waste
+159,en,hard,"Zn-Pb sulfide tailings management, flotation concentrate residue, mine waste stream LCA","market for sulfidic tailings, from zinc-lead mine operation",Treatment and disposal of hazardous waste
+160,en,very hard,secondary zinc extraction for battery cathode precursors,"market for sulfidic tailings, from zinc-lead mine operation",Treatment and disposal of hazardous waste
+161,en,easy,waste glass treatment,"treatment of waste glass pane in burnable frame, sorting plant",Materials recovery
+162,en,medium,recycling glass window panels facility,"treatment of waste glass pane in burnable frame, sorting plant",Materials recovery
+163,en,hard,WEEE glass cullet preprocessing combustion frame sorting facility,"treatment of waste glass pane in burnable frame, sorting plant",Materials recovery
+164,en,very hard,laminated architectural glazing recycling processes for thermal insulation retrofit materials,"treatment of waste glass pane in burnable frame, sorting plant",Materials recovery
+165,en,easy,municipal solid waste,market for municipal solid waste,Treatment and disposal of non-hazardous waste
+166,en,medium,urban household waste trade,market for municipal solid waste,Treatment and disposal of non-hazardous waste
+167,en,hard,MSW municipal solid waste management system waste sorting LCA collection logistics landfill biogenic carbon sequestration,market for municipal solid waste,Treatment and disposal of non-hazardous waste
+168,en,very hard,urban waste-to-energy feedstock for decentralized resource recovery systems,market for municipal solid waste,Treatment and disposal of non-hazardous waste
+169,en,easy,butadiene crude,"market for butadiene, crude",Manufacture of other chemical products
+170,en,medium,raw butadiene supply,"market for butadiene, crude",Manufacture of other chemical products
+171,en,hard,C4 olefin extraction crude butadiene stream petrochemical feedstock,"market for butadiene, crude",Manufacture of other chemical products
+172,en,very hard,styrene-butadiene rubber synthesis for tire manufacturing,"market for butadiene, crude",Manufacture of other chemical products
+173,en,easy,freight train transport,"market group for transport, freight, train, fleet average",Freight rail transport
+174,en,medium,rail freight transport average fleet,"market group for transport, freight, train, fleet average",Freight rail transport
+175,en,hard,average fleet rail freight transport market group LCI ecoinvent,"market group for transport, freight, train, fleet average",Freight rail transport
+176,en,very hard,rail freight logistics energy intensity for intermodal cargo transport systems,"market group for transport, freight, train, fleet average",Freight rail transport
+177,en,easy,phosgene production liquid,"phosgene production, liquid",Manufacture of basic chemicals
+178,en,medium,liquid carbonyl chloride manufacturing,"phosgene production, liquid",Manufacture of basic chemicals
+179,en,hard,COCl2 synthesis via oxidative carbonylation in gas-phase reactor,"phosgene production, liquid",Manufacture of basic chemicals
+180,en,very hard,polycarbonate resin synthesis for optical disc manufacturing,"phosgene production, liquid",Manufacture of basic chemicals
+181,en,easy,fava bean feed production,"fava bean, feed production, Swiss integrated production",Manufacture of prepared animal feeds
+182,en,medium,broad bean livestock feed Switzerland,"fava bean, feed production, Swiss integrated production",Manufacture of prepared animal feeds
+183,en,hard,Vicia faba L. feedstock cultivation Swiss IP agroecological system LCA,"fava bean, feed production, Swiss integrated production",Manufacture of prepared animal feeds
+184,en,very hard,ruminant nutrition protein sources in sustainable alpine livestock systems,"fava bean, feed production, Swiss integrated production",Manufacture of prepared animal feeds
+185,en,easy,peat moss production,"peat moss production, horticultural use",Extraction of peat
+186,en,medium,sphagnum harvesting horticulture,"peat moss production, horticultural use",Extraction of peat
+187,en,hard,Sphagnum biomass harvesting AND horticultural substrate formulation AND LCA cradle-to-gate,"peat moss production, horticultural use",Extraction of peat
+188,en,very hard,soil amendment inputs for high-value nursery stock cultivation,"peat moss production, horticultural use",Extraction of peat
+189,en,easy,catalytic converter CHP plant,"market for catalytic converter, three-way, mini CHP plant",Manufacture of parts and accessories for motor vehicles
+190,en,medium,three-way emission control catalyst mini combined heat power,"market for catalytic converter, three-way, mini CHP plant",Manufacture of parts and accessories for motor vehicles
+191,en,hard,TWC catalyst market mini combined heat and power unit LCA,"market for catalytic converter, three-way, mini CHP plant",Manufacture of parts and accessories for motor vehicles
+192,en,very hard,emission control systems in decentralized combined heat and power generation,"market for catalytic converter, three-way, mini CHP plant",Manufacture of parts and accessories for motor vehicles
+193,en,easy,municipal solid waste landfill,"treatment of residues, MSWI[F], municipal solid waste, residual material landfill",Treatment and disposal of hazardous waste
+194,en,medium,municipal waste incineration ash disposal,"treatment of residues, MSWI[F], municipal solid waste, residual material landfill",Treatment and disposal of hazardous waste
+195,en,hard,MSWI bottom ash stabilization residuals landfill disposal municipal solid waste treatment,"treatment of residues, MSWI[F], municipal solid waste, residual material landfill",Treatment and disposal of hazardous waste
+196,en,very hard,post-incineration bottom ash management for inert construction fill applications,"treatment of residues, MSWI[F], municipal solid waste, residual material landfill",Treatment and disposal of hazardous waste
+197,en,easy,bottom ash treatment polyethylene,"treatment of bottom ash, MSWI, waste sealing sheet, polyethylene, slag compartment",Treatment and disposal of non-hazardous waste
+198,en,medium,municipal solid waste incineration ash processing polyethylene liner,"treatment of bottom ash, MSWI, waste sealing sheet, polyethylene, slag compartment",Treatment and disposal of non-hazardous waste
+199,en,hard,MSWI bottom ash beneficiation polyethylene waste encapsulation slag compartment treatment,"treatment of bottom ash, MSWI, waste sealing sheet, polyethylene, slag compartment",Treatment and disposal of non-hazardous waste
+200,en,very hard,municipal solid waste incineration residue valorization for construction aggregate stabilization,"treatment of bottom ash, MSWI, waste sealing sheet, polyethylene, slag compartment",Treatment and disposal of non-hazardous waste
+201,en,easy,sugar sugarcane,"market for sugar, from sugarcane",Manufacture of sugar
+202,en,medium,sugarcane sweetener supply,"market for sugar, from sugarcane",Manufacture of sugar
+203,en,hard,sucrose extraction process from Saccharum officinarum biomass market,"market for sugar, from sugarcane",Manufacture of sugar
+204,en,very hard,bioethanol feedstock for renewable transportation fuels,"market for sugar, from sugarcane",Manufacture of sugar
+205,en,easy,passenger bicycle transport,"market for transport, passenger, bicycle",Other passenger land transport
+206,en,medium,passenger cycling transport,"market for transport, passenger, bicycle",Other passenger land transport
+207,en,hard,passenger transport modal shift bicycle LCIA inventory transport service unit,"market for transport, passenger, bicycle",Other passenger land transport
+208,en,very hard,lightweight urban mobility solutions for last-mile connectivity,"market for transport, passenger, bicycle",Other passenger land transport
+209,en,easy,sanitary ceramics,market for sanitary ceramics,Manufacture of clay building materials
+210,en,medium,bathroom ceramic products,market for sanitary ceramics,Manufacture of clay building materials
+211,en,hard,sanitaryware manufacturing process ceramics vitrified porcelain market,market for sanitary ceramics,Manufacture of clay building materials
+212,en,very hard,residential and commercial bathroom fixture manufacturing materials,market for sanitary ceramics,Manufacture of clay building materials
+213,en,easy,used steel overflow element,"market for used room-connecting overflow element steel, approx. 40 m3/h",Materials recovery
+214,en,medium,secondhand steel overflow device 40 m3/h,"market for used room-connecting overflow element steel, approx. 40 m3/h",Materials recovery
+215,en,hard,"secondary steel market for inter-room overflow device, 40 m³/h rated flow, Cr-Ni alloy piping","market for used room-connecting overflow element steel, approx. 40 m3/h",Materials recovery
+216,en,very hard,pressure regulation components in HVAC air balancing systems,"market for used room-connecting overflow element steel, approx. 40 m3/h",Materials recovery
+217,en,easy,potassium perchlorate production,potassium perchlorate production,Manufacture of basic chemicals
+218,en,medium,potassium chlorate synthesis,potassium perchlorate production,Manufacture of basic chemicals
+219,en,hard,electrochemical synthesis of KClO4 oxidizer industrial-scale perchlorate salt crystallization,potassium perchlorate production,Manufacture of basic chemicals
+220,en,very hard,solid rocket propellant oxidizers,potassium perchlorate production,Manufacture of basic chemicals
+221,en,easy,wood chipping mobile chipper,"wood chipping, mobile chipper, at forest road",Logging
+222,en,medium,mobile wood shredding forest access,"wood chipping, mobile chipper, at forest road",Logging
+223,en,hard,mobile biomass comminution FSC-certified forest residue preprocessing,"wood chipping, mobile chipper, at forest road",Logging
+224,en,very hard,biomass preprocessing for lignocellulosic biofuel feedstock,"wood chipping, mobile chipper, at forest road",Logging
+225,en,easy,hydroxylamine market,market for hydroxylamine,Manufacture of basic chemicals
+226,en,medium,hydroxyamine supply chain,market for hydroxylamine,Manufacture of basic chemicals
+227,en,hard,hydroxylamine sulfate synthesis CAS 7803-49-8 chemical intermediate supply chain LCA,market for hydroxylamine,Manufacture of basic chemicals
+228,en,very hard,intermediate for caprolactam synthesis in nylon manufacturing,market for hydroxylamine,Manufacture of basic chemicals
+229,en,easy,laminating foil acrylic binder,"market for laminating service, foil, with acrylic binder",Service activities related to printing
+230,en,medium,foil lamination acrylic coating,"market for laminating service, foil, with acrylic binder",Service activities related to printing
+231,en,hard,foil lamination process acrylic polymer binder market service LCA,"market for laminating service, foil, with acrylic binder",Service activities related to printing
+232,en,very hard,high-barrier flexible packaging for pharmaceutical blister packs,"market for laminating service, foil, with acrylic binder",Service activities related to printing
+233,en,easy,petroleum combustion drilling,"market for petroleum combustion, in drilling tests",Extraction of crude petroleum
+234,en,medium,crude oil burning drilling analysis,"market for petroleum combustion, in drilling tests",Extraction of crude petroleum
+235,en,hard,petroleum hydrocarbon combustion LCA drilling rig operational emissions,"market for petroleum combustion, in drilling tests",Extraction of crude petroleum
+236,en,very hard,hydrocarbon extraction efficiency in exploratory well logging,"market for petroleum combustion, in drilling tests",Extraction of crude petroleum
+237,en,easy,hydrazine market,market for hydrazine,Manufacture of basic chemicals
+238,en,medium,hydrazine chemical supply,market for hydrazine,Manufacture of basic chemicals
+239,en,hard,N2H4 synthesis market hydrazine hydrate BASF process LCA,market for hydrazine,Manufacture of basic chemicals
+240,en,very hard,monopropellant formulations for satellite attitude control systems,market for hydrazine,Manufacture of basic chemicals
+241,en,easy,cattle slaughtering red meat,"cattle for slaughtering, live weight to generic market for red meat, live weight",Raising of cattle and buffaloes
+242,en,medium,beef cattle slaughtering live weight,"cattle for slaughtering, live weight to generic market for red meat, live weight",Raising of cattle and buffaloes
+243,en,hard,bovine livestock culling LWG slaughterhouse gate-to-market red meat supply chain LCA,"cattle for slaughtering, live weight to generic market for red meat, live weight",Raising of cattle and buffaloes
+244,en,very hard,ruminant-derived protein sources for pet food formulations,"cattle for slaughtering, live weight to generic market for red meat, live weight",Raising of cattle and buffaloes
+245,en,easy,sheep meat production,"sheep production, for meat",Raising of sheep and goats
+246,en,medium,lamb farming livestock,"sheep production, for meat",Raising of sheep and goats
+247,en,hard,"Ovine livestock husbandry system, feed conversion efficiency, enteric CH4 emissions, pasture-based finishing","sheep production, for meat",Raising of sheep and goats
+248,en,very hard,laminated lamb leather components in high-end footwear manufacturing,"sheep production, for meat",Raising of sheep and goats
+249,en,easy,three-conductor cable production,"cable production, three-conductor cable",Manufacture of other electronic and electric wires and cables
+250,en,medium,three-core wire manufacturing,"cable production, three-conductor cable",Manufacture of other electronic and electric wires and cables
+251,en,hard,PVC insulated tri-conductor cable extrusion process IEC 60228 conductor class 2 Cu conductor drawing,"cable production, three-conductor cable",Manufacture of other electronic and electric wires and cables
+252,en,very hard,electrical wiring harnesses for residential power distribution,"cable production, three-conductor cable",Manufacture of other electronic and electric wires and cables
+253,en,easy,tanker production liquid goods,"tanker production, for liquid goods other than petroleum and liquefied natural gas",Building of ships and floating structures
+254,en,medium,liquid cargo container manufacturing,"tanker production, for liquid goods other than petroleum and liquefied natural gas",Building of ships and floating structures
+255,en,hard,ISO 1496 container fabrication for non-petroleum bulk liquid tanker chassis assembly,"tanker production, for liquid goods other than petroleum and liquefied natural gas",Building of ships and floating structures
+256,en,very hard,cryogenic storage solutions for industrial-scale chemical transport,"tanker production, for liquid goods other than petroleum and liquefied natural gas",Building of ships and floating structures
+257,en,easy,dung slab construction,dung slab construction,Construction of buildings
+258,en,medium,compressed cow dung bricks,dung slab construction,Construction of buildings
+259,en,hard,biogenic construction materials ORG soil stabilization calcined clay admixture dung-based composite slab fabrication,dung slab construction,Construction of buildings
+260,en,very hard,earthen biocomposite panels for low-impact building envelopes,dung slab construction,Construction of buildings
+261,en,easy,PV cell production waste treatment,"treatment of residues, MSWI-WWT, WW from PV cell production, residual material landfill",Treatment and disposal of hazardous waste
+262,en,medium,incineration ash wastewater landfill,"treatment of residues, MSWI-WWT, WW from PV cell production, residual material landfill",Treatment and disposal of hazardous waste
+263,en,hard,MSWI bottom ash leachate treatment PV wafer fabrication wastewater residuals landfill disposal,"treatment of residues, MSWI-WWT, WW from PV cell production, residual material landfill",Treatment and disposal of hazardous waste
+264,en,very hard,silicon wafer fabrication waste management in photovoltaic module supply chains,"treatment of residues, MSWI-WWT, WW from PV cell production, residual material landfill",Treatment and disposal of hazardous waste
+265,en,easy,residues treatment landfill,"treatment of residues, MSWI-WWT, WW from GGBFS production, residual material landfill",Treatment and disposal of hazardous waste
+266,en,medium,municipal solid waste incineration sludge landfill,"treatment of residues, MSWI-WWT, WW from GGBFS production, residual material landfill",Treatment and disposal of hazardous waste
+267,en,hard,MSWI leachate treatment residuals GGBFS wastewater management landfill disposal,"treatment of residues, MSWI-WWT, WW from GGBFS production, residual material landfill",Treatment and disposal of hazardous waste
+268,en,very hard,blast furnace slag valorization in concrete admixture waste water treatment sludge management,"treatment of residues, MSWI-WWT, WW from GGBFS production, residual material landfill",Treatment and disposal of hazardous waste
+269,en,easy,municipal solid waste open burning,"treatment of municipal solid waste, open burning",Treatment and disposal of non-hazardous waste
+270,en,medium,urban garbage disposal open flame,"treatment of municipal solid waste, open burning",Treatment and disposal of non-hazardous waste
+271,en,hard,MSW pyrolysis open-air combustion uncontrolled emissions,"treatment of municipal solid waste, open burning",Treatment and disposal of non-hazardous waste
+272,en,very hard,informal disposal methods impacting urban air quality management,"treatment of municipal solid waste, open burning",Treatment and disposal of non-hazardous waste
+273,en,easy,dichlobenil market,market for dichlobenil,Manufacture of basic chemicals
+274,en,medium,dichlobenil herbicide supply,market for dichlobenil,Manufacture of basic chemicals
+275,en,hard,CAS 1194-65-6 herbicide formulation supply chain,market for dichlobenil,Manufacture of basic chemicals
+276,en,very hard,non-selective herbicide formulations for invasive plant control in agriculture and infrastructure maintenance,market for dichlobenil,Manufacture of basic chemicals
+277,en,easy,barley grain production,"barley grain production, winter, conventional, plain region","Growing of cereals (except rice), leguminous crops and oil seeds"
+278,en,medium,"winter barley farming, traditional, flatlands","barley grain production, winter, conventional, plain region","Growing of cereals (except rice), leguminous crops and oil seeds"
+279,en,hard,Cereal crop cultivation winter barley Triticum aestivum conventional agronomic practices plain agroecosystem LCI,"barley grain production, winter, conventional, plain region","Growing of cereals (except rice), leguminous crops and oil seeds"
+280,en,very hard,malting raw materials for craft brewing industry,"barley grain production, winter, conventional, plain region","Growing of cereals (except rice), leguminous crops and oil seeds"
+281,en,easy,waste newspaper incineration,"treatment of waste newspaper, municipal incineration FAE",Treatment and disposal of non-hazardous waste
+282,en,medium,recycling of old newsprint combustion,"treatment of waste newspaper, municipal incineration FAE",Treatment and disposal of non-hazardous waste
+283,en,hard,MSWI FAE waste newspaper pyrolysis thermal treatment LCA,"treatment of waste newspaper, municipal incineration FAE",Treatment and disposal of non-hazardous waste
+284,en,very hard,secondary fiber recovery energy integration in paper recycling loops,"treatment of waste newspaper, municipal incineration FAE",Treatment and disposal of non-hazardous waste
+285,en,easy,nylon 6 market,market for nylon 6,Manufacture of plastics and synthetic rubber in primary forms
+286,en,medium,nylon polymer supply,market for nylon 6,Manufacture of plastics and synthetic rubber in primary forms
+287,en,hard,polycaprolactam polymerization market nylon 6 supply chain,market for nylon 6,Manufacture of plastics and synthetic rubber in primary forms
+288,en,very hard,high-performance textile fibers for industrial filtration membranes,market for nylon 6,Manufacture of plastics and synthetic rubber in primary forms
+289,en,easy,tube insulation elastomere,"market for tube insulation, elastomere",Manufacture of other rubber products
+290,en,medium,elastomeric pipe insulation,"market for tube insulation, elastomere",Manufacture of other rubber products
+291,en,hard,EPDM elastomeric thermal insulation production market,"market for tube insulation, elastomere",Manufacture of other rubber products
+292,en,very hard,thermal management solutions for refrigeration piping systems,"market for tube insulation, elastomere",Manufacture of other rubber products
+293,en,easy,organic chemical market,"market for chemical, organic","Manufacture of basic chemicals, fertilizers and nitrogen compounds, plastics"
+294,en,medium,organic chemical supply,"market for chemical, organic","Manufacture of basic chemicals, fertilizers and nitrogen compounds, plastics"
+295,en,hard,bio-based chemical commodity market AND CAS registry compounds AND cradle-to-gate LCI,"market for chemical, organic","Manufacture of basic chemicals, fertilizers and nitrogen compounds, plastics"
+296,en,very hard,biodegradable polymer precursor synthesis for compostable packaging materials,"market for chemical, organic","Manufacture of basic chemicals, fertilizers and nitrogen compounds, plastics"
+297,en,easy,onshore well oil gas,"market for onshore well, oil/gas",Support activities for petroleum and natural gas extraction
+298,en,medium,land-based oil drilling equipment,"market for onshore well, oil/gas",Support activities for petroleum and natural gas extraction
+299,en,hard,onshore hydrocarbon extraction well drilling rig API casing tubing completion fluids,"market for onshore well, oil/gas",Support activities for petroleum and natural gas extraction
+300,en,very hard,hydrocarbon extraction infrastructure for terrestrial energy reservoirs,"market for onshore well, oil/gas",Support activities for petroleum and natural gas extraction
+301,en,easy,internal combustion engine shredding,"treatment of used internal combustion engine, passenger car, shredding",Materials recovery
+302,en,medium,end-of-life vehicle engine recycling,"treatment of used internal combustion engine, passenger car, shredding",Materials recovery
+303,en,hard,ELV dismantling shredding IC engine end-of-life automotive secondary metallurgy,"treatment of used internal combustion engine, passenger car, shredding",Materials recovery
+304,en,very hard,end-of-life vehicle material recovery for automotive powertrain component recycling,"treatment of used internal combustion engine, passenger car, shredding",Materials recovery
+305,en,easy,water pump production,"water pump production, 22kW",Manufacture of fluid power equipment
+306,en,medium,22kW fluid transfer unit manufacturing,"water pump production, 22kW",Manufacture of fluid power equipment
+307,en,hard,centrifugal pump manufacturing ISO 9906 22 kW motor assembly,"water pump production, 22kW",Manufacture of fluid power equipment
+308,en,very hard,irrigation system infrastructure components,"water pump production, 22kW",Manufacture of fluid power equipment
+309,en,easy,wind turbine construction concrete tower onshore,"wind turbine construction, 2.3MW, precast concrete tower, onshore","Manufacture of engines and turbines, except aircraft, vehicle and cycle eng"
+310,en,medium,onshore windmill assembly precast concrete,"wind turbine construction, 2.3MW, precast concrete tower, onshore","Manufacture of engines and turbines, except aircraft, vehicle and cycle eng"
+311,en,hard,WTG EOL precast RC tower assembly onshore 2.3MW LCA,"wind turbine construction, 2.3MW, precast concrete tower, onshore","Manufacture of engines and turbines, except aircraft, vehicle and cycle eng"
+312,en,very hard,utility-scale renewable energy infrastructure precast structural components,"wind turbine construction, 2.3MW, precast concrete tower, onshore","Manufacture of engines and turbines, except aircraft, vehicle and cycle eng"
+313,en,easy,cotton circular knitting,"textile production, cotton, circular knitting",Manufacture of knitted and crocheted fabrics
+314,en,medium,"cotton fabric manufacturing, weft knitting","textile production, cotton, circular knitting",Manufacture of knitted and crocheted fabrics
+315,en,hard,ring-spun cotton yarn circular knitting process textile fiber manufacturing LCA,"textile production, cotton, circular knitting",Manufacture of knitted and crocheted fabrics
+316,en,very hard,athleisure garment fabrication using seamless knit construction,"textile production, cotton, circular knitting",Manufacture of knitted and crocheted fabrics
+317,en,easy,compressed air market,"market for compressed air, 1200 kPa gauge",Manufacture of basic chemicals
+318,en,medium,compressed air supply 12 bar,"market for compressed air, 1200 kPa gauge",Manufacture of basic chemicals
+319,en,hard,compressed air generation 1200 kPa gauge pneumatic energy supply LCA,"market for compressed air, 1200 kPa gauge",Manufacture of basic chemicals
+320,en,very hard,pneumatic control systems for industrial automation,"market for compressed air, 1200 kPa gauge",Manufacture of basic chemicals
+321,en,easy,electronic component factory,market for electronic component factory,Construction of other civil engineering projects
+322,en,medium,electronic parts manufacturing facility,market for electronic component factory,Construction of other civil engineering projects
+323,en,hard,SMT assembly line semiconductor fabrication market,market for electronic component factory,Construction of other civil engineering projects
+324,en,very hard,high-reliability printed circuit board substrates for aerospace avionics,market for electronic component factory,Construction of other civil engineering projects
+325,en,easy,sea freight tanker liquid goods,"transport, freight, sea, tanker for liquid goods other than petroleum and liquefied natural gas, heavy fuel oil",Sea and coastal freight water transport
+326,en,medium,marine freight liquid bulk shipping,"transport, freight, sea, tanker for liquid goods other than petroleum and liquefied natural gas, heavy fuel oil",Sea and coastal freight water transport
+327,en,hard,marine freight transport HFO-fueled tanker liquid bulk non-petroleum cargo IMO MARPOL Annex VI,"transport, freight, sea, tanker for liquid goods other than petroleum and liquefied natural gas, heavy fuel oil",Sea and coastal freight water transport
+328,en,very hard,bulk chemical supply chains maritime logistics hazardous liquid bulk transport,"transport, freight, sea, tanker for liquid goods other than petroleum and liquefied natural gas, heavy fuel oil",Sea and coastal freight water transport
+329,en,easy,electricity import UA,"electricity, high voltage, import from UA","Electric power generation, transmission and distribution"
+330,en,medium,high voltage power import Ukraine,"electricity, high voltage, import from UA","Electric power generation, transmission and distribution"
+331,en,hard,HV AC grid import UA 400kV transmission losses LCA,"electricity, high voltage, import from UA","Electric power generation, transmission and distribution"
+332,en,very hard,cross-border grid integration for renewable energy balancing,"electricity, high voltage, import from UA","Electric power generation, transmission and distribution"
+333,en,easy,coke production,coke production,Manufacture of coke oven products
+334,en,medium,coal carbonization process,coke production,Manufacture of coke oven products
+335,en,hard,by-product coke oven gas recovery in metallurgical coke battery,coke production,Manufacture of coke oven products
+336,en,very hard,blast furnace carbon reductants for pig iron manufacturing,coke production,Manufacture of coke oven products
+337,en,easy,cooling energy -15 °C,"market for cooling energy, at -15 °C",Steam and air conditioning supply
+338,en,medium,chilled energy supply minus 15 degrees,"market for cooling energy, at -15 °C",Steam and air conditioning supply
+339,en,hard,subzero refrigeration demand -15°C cooling load HVAC chiller COP,"market for cooling energy, at -15 °C",Steam and air conditioning supply
+340,en,very hard,cryogenic preservation systems for biopharmaceutical cold chain logistics,"market for cooling energy, at -15 °C",Steam and air conditioning supply
+341,en,easy,sewage sludge treatment landfill,"treatment of sewage sludge, 75% water, WWT, WW from medium density board production, sanitary landfill",Treatment and disposal of non-hazardous waste
+342,en,medium,sludge processing wastewater MDF manufacturing landfill disposal,"treatment of sewage sludge, 75% water, WWT, WW from medium density board production, sanitary landfill",Treatment and disposal of non-hazardous waste
+343,en,hard,anaerobic digestion of sewage sludge MDW effluent WWTP residuals sanitary landfill disposal,"treatment of sewage sludge, 75% water, WWT, WW from medium density board production, sanitary landfill",Treatment and disposal of non-hazardous waste
+344,en,very hard,residual biomass management in engineered wood manufacturing waste streams,"treatment of sewage sludge, 75% water, WWT, WW from medium density board production, sanitary landfill",Treatment and disposal of non-hazardous waste
+345,en,easy,waste polyvinylchloride residues,"market for residues, MSWI[F]-WWT-SLF, waste polyvinylchloride",Treatment and disposal of non-hazardous waste
+346,en,medium,incineration ash recycling PVC,"market for residues, MSWI[F]-WWT-SLF, waste polyvinylchloride",Treatment and disposal of non-hazardous waste
+347,en,hard,MSWI fly ash treatment solid landfill polyvinyl chloride residue recovery,"market for residues, MSWI[F]-WWT-SLF, waste polyvinylchloride",Treatment and disposal of non-hazardous waste
+348,en,very hard,flame-retardant additives recovery for electrical cable insulation recycling,"market for residues, MSWI[F]-WWT-SLF, waste polyvinylchloride",Treatment and disposal of non-hazardous waste
+349,en,easy,lignite mine,lignite mine operation,Mining of lignite
+350,en,medium,brown coal extraction,lignite mine operation,Mining of lignite
+351,en,hard,surface mining lignite extraction overburden removal LCA,lignite mine operation,Mining of lignite
+352,en,very hard,low-rank coal extraction for thermal power generation fuel supply,lignite mine operation,Mining of lignite
+353,en,easy,clinker production,"clinker production, average","Manufacture of cement, lime and plaster"
+354,en,medium,portland cement clinker manufacturing,"clinker production, average","Manufacture of cement, lime and plaster"
+355,en,hard,Portland cement clinker calcination kiln pyroprocessing CaO-SiO2 phase equilibrium,"clinker production, average","Manufacture of cement, lime and plaster"
+356,en,very hard,portland cement binder for reinforced concrete infrastructure,"clinker production, average","Manufacture of cement, lime and plaster"
+357,en,easy,maize silage production,"maize silage production, Swiss integrated production, intensive",Growing of other non-perennial crops
+358,en,medium,corn forage cultivation Swiss intensive farming,"maize silage production, Swiss integrated production, intensive",Growing of other non-perennial crops
+359,en,hard,Zea mays ensiling process Swiss IP intensive cultivation N fertilizer NH4NO3 application,"maize silage production, Swiss integrated production, intensive",Growing of other non-perennial crops
+360,en,very hard,dairy cattle feedstock optimization in alpine agroecosystems,"maize silage production, Swiss integrated production, intensive",Growing of other non-perennial crops
+361,en,easy,door glass wood,"market for door, inner, glass-wood",Manufacture of builders' carpentry and joinery
+362,en,medium,interior wooden door with glass,"market for door, inner, glass-wood",Manufacture of builders' carpentry and joinery
+363,en,hard,glazed timber door manufacturing process with laminated safety glass assembly,"market for door, inner, glass-wood",Manufacture of builders' carpentry and joinery
+364,en,very hard,thermal insulation components in passive building envelope systems,"market for door, inner, glass-wood",Manufacture of builders' carpentry and joinery
+365,en,easy,blast furnace slag,ground granulated blast furnace slag production,Manufacture of non-metallic mineral products n.e.c.
+366,en,medium,granulated slag manufacturing,ground granulated blast furnace slag production,Manufacture of non-metallic mineral products n.e.c.
+367,en,hard,GGBFS vitrification granulation slag cementitious material production,ground granulated blast furnace slag production,Manufacture of non-metallic mineral products n.e.c.
+368,en,very hard,supplementary cementitious materials for high-performance concrete formulations,ground granulated blast furnace slag production,Manufacture of non-metallic mineral products n.e.c.
+369,en,easy,recultivation iron mine,"market for recultivation, iron mine",Remediation activities and other waste management services
+370,en,medium,iron mine site restoration,"market for recultivation, iron mine",Remediation activities and other waste management services
+371,en,hard,post-mining land reclamation iron ore extraction site remediation LCA,"market for recultivation, iron mine",Remediation activities and other waste management services
+372,en,very hard,post-mining land rehabilitation for sustainable iron ore extraction sites,"market for recultivation, iron mine",Remediation activities and other waste management services
+373,en,easy,milking market,market for milking,Support activities for animal production
+374,en,medium,dairy extraction process,market for milking,Support activities for animal production
+375,en,hard,dairy herd management system milking parlor throughput LCA,market for milking,Support activities for animal production
+376,en,very hard,dairy protein supply chain for fermented milk products,market for milking,Support activities for animal production
+377,en,easy,wastewater treatment grass refinery,"treatment of wastewater from grass refinery, wastewater treatment",Sewerage
+378,en,medium,grass biorefinery effluent processing,"treatment of wastewater from grass refinery, wastewater treatment",Sewerage
+379,en,hard,anaerobic digestion of lignocellulosic effluent from Poaceae biorefinery wastewater treatment,"treatment of wastewater from grass refinery, wastewater treatment",Sewerage
+380,en,very hard,biorefinery effluent management for lignocellulosic biomass valorization,"treatment of wastewater from grass refinery, wastewater treatment",Sewerage
+381,en,easy,laptop operation electricity renewable energy,"operation, computer, laptop, video mode, electricity from renewable energy products","Computer programming, consultancy and related activities"
+382,en,medium,laptop use renewable electricity,"operation, computer, laptop, video mode, electricity from renewable energy products","Computer programming, consultancy and related activities"
+383,en,hard,"laptop operation phase, ICT device, video playback, renewable electricity mix, ecoinvent process dataset","operation, computer, laptop, video mode, electricity from renewable energy products","Computer programming, consultancy and related activities"
+384,en,very hard,energy-efficient data processing for cloud-based remote collaboration tools,"operation, computer, laptop, video mode, electricity from renewable energy products","Computer programming, consultancy and related activities"
+385,en,easy,bottom ash treatment,"treatment of bottom ash, MSWI, waste sink from recycling of HDPE, slag compartment",Treatment and disposal of non-hazardous waste
+386,en,medium,municipal solid waste incineration residue processing,"treatment of bottom ash, MSWI, waste sink from recycling of HDPE, slag compartment",Treatment and disposal of non-hazardous waste
+387,en,hard,MSWI bottom ash treatment slag compartment HDPE recycling waste sink process,"treatment of bottom ash, MSWI, waste sink from recycling of HDPE, slag compartment",Treatment and disposal of non-hazardous waste
+388,en,very hard,secondary raw materials recovery from municipal solid waste incineration for construction aggregate substitution,"treatment of bottom ash, MSWI, waste sink from recycling of HDPE, slag compartment",Treatment and disposal of non-hazardous waste
+389,en,easy,urea ammonium nitrate,market for urea ammonium nitrate mix,Manufacture of fertilizers and nitrogen compounds
+390,en,medium,urea nitrate fertilizer production,market for urea ammonium nitrate mix,Manufacture of fertilizers and nitrogen compounds
+391,en,hard,UAN fertilizer synthesis NH2CONH2 + NH4NO3 supply chain,market for urea ammonium nitrate mix,Manufacture of fertilizers and nitrogen compounds
+392,en,very hard,high-efficiency nitrogen fertilizer formulations for intensive cereal crop yield optimization,market for urea ammonium nitrate mix,Manufacture of fertilizers and nitrogen compounds
+393,en,easy,waste reinforcement steel treatment,"treatment of waste reinforcement steel, sorting plant",Materials recovery
+394,en,medium,recycled rebar processing facility,"treatment of waste reinforcement steel, sorting plant",Materials recovery
+395,en,hard,scrap rebar segregation facility EAF feedstock preprocessing,"treatment of waste reinforcement steel, sorting plant",Materials recovery
+396,en,very hard,preprocessing of reclaimed rebar for concrete structural reinforcement reuse,"treatment of waste reinforcement steel, sorting plant",Materials recovery
+397,en,easy,oat grain feed,"oat grain, feed production",Manufacture of prepared animal feeds
+398,en,medium,oat cereal cultivation,"oat grain, feed production",Manufacture of prepared animal feeds
+399,en,hard,Cereal crop agronomy oat biomass yield feedstock cultivation LCA,"oat grain, feed production",Manufacture of prepared animal feeds
+400,en,very hard,ruminant livestock nutrition inputs for enteric methane mitigation strategies,"oat grain, feed production",Manufacture of prepared animal feeds
+401,en,easy,waste polyurethane treatment open dump,"treatment of waste polyurethane, open dump, hyperarid infiltration class (-250mm)",Treatment and disposal of non-hazardous waste
+402,en,medium,"disposal of polyurethane foam, dry landfill","treatment of waste polyurethane, open dump, hyperarid infiltration class (-250mm)",Treatment and disposal of non-hazardous waste
+403,en,hard,PU waste management open dump hyperarid infiltration class -250mm landfill leachate polyol isocyanate degradation,"treatment of waste polyurethane, open dump, hyperarid infiltration class (-250mm)",Treatment and disposal of non-hazardous waste
+404,en,very hard,polyurethane foam waste management in arid landfill leachate attenuation,"treatment of waste polyurethane, open dump, hyperarid infiltration class (-250mm)",Treatment and disposal of non-hazardous waste
+405,en,easy,polyvinylfluoride dispersion,"market for polyvinylfluoride, dispersion",Manufacture of plastics and synthetic rubber in primary forms
+406,en,medium,polyvinylidene fluoride emulsion,"market for polyvinylfluoride, dispersion",Manufacture of plastics and synthetic rubber in primary forms
+407,en,hard,PVF dispersion synthesis polymerization emulsion fluoropolymer market inventory,"market for polyvinylfluoride, dispersion",Manufacture of plastics and synthetic rubber in primary forms
+408,en,very hard,fluoropolymer coatings for photovoltaic module encapsulation,"market for polyvinylfluoride, dispersion",Manufacture of plastics and synthetic rubber in primary forms
+409,en,easy,inland waterways barge diesel transport freight,"transport, freight, inland waterways, barge, diesel",Inland freight water transport
+410,en,medium,diesel-powered barge shipping,"transport, freight, inland waterways, barge, diesel",Inland freight water transport
+411,en,hard,"inland waterway freight transport, diesel-powered barge logistics, LCI barge propulsion systems, ISO 8178 emission standards","transport, freight, inland waterways, barge, diesel",Inland freight water transport
+412,en,very hard,bulk commodity logistics for heavy industrial supply chains via low-emission inland waterway corridors,"transport, freight, inland waterways, barge, diesel",Inland freight water transport
+413,en,easy,tyre wear treatment,"treatment of tyre wear emissions, passenger car",Treatment and disposal of non-hazardous waste
+414,en,medium,passenger vehicle tire abrasion control,"treatment of tyre wear emissions, passenger car",Treatment and disposal of non-hazardous waste
+415,en,hard,passenger vehicle non-exhaust PM10 abatement via TRWP mitigation technologies,"treatment of tyre wear emissions, passenger car",Treatment and disposal of non-hazardous waste
+416,en,very hard,non-exhaust particulate abatement in urban vehicular microclimate management,"treatment of tyre wear emissions, passenger car",Treatment and disposal of non-hazardous waste
+417,en,easy,coffee arabica production,"coffee green bean production, arabica, semi-mechanized",Growing of beverage crops
+418,en,medium,arabica coffee bean cultivation semi-automated,"coffee green bean production, arabica, semi-mechanized",Growing of beverage crops
+419,en,hard,arabica coffee green bean cultivation semi-mechanized agrochemical input inventory LCA,"coffee green bean production, arabica, semi-mechanized",Growing of beverage crops
+420,en,very hard,specialty beverage supply chain raw material sourcing,"coffee green bean production, arabica, semi-mechanized",Growing of beverage crops
+421,en,easy,phosphate beneficiation,phosphate rock beneficiation,Mining of chemical and fertilizer minerals
+422,en,medium,phosphate ore processing,phosphate rock beneficiation,Mining of chemical and fertilizer minerals
+423,en,hard,phosphate ore upgrading flotation P2O5 recovery beneficiation process,phosphate rock beneficiation,Mining of chemical and fertilizer minerals
+424,en,very hard,phosphorus fertilizer raw material preparation for agricultural nutrient management,phosphate rock beneficiation,Mining of chemical and fertilizer minerals
+425,en,easy,precious metal refinery,market for precious metal refinery,Construction of buildings
+426,en,medium,precious metal processing plant,market for precious metal refinery,Construction of buildings
+427,en,hard,PM extraction hydrometallurgical refining Au Ag Pt group metals LCA inventory,market for precious metal refinery,Construction of buildings
+428,en,very hard,high-purity conductive materials for semiconductor fabrication,market for precious metal refinery,Construction of buildings
+429,en,easy,natural gas sweetening,"sweetening, natural gas",Extraction of natural gas
+430,en,medium,natural gas purification,"sweetening, natural gas",Extraction of natural gas
+431,en,hard,amine gas treating process for natural gas H2S removal,"sweetening, natural gas",Extraction of natural gas
+432,en,very hard,hydrocarbon processing for pipeline fuel quality enhancement,"sweetening, natural gas",Extraction of natural gas
+433,en,easy,sugarcane market,market for sugarcane,Growing of sugar cane
+434,en,medium,sugarcane commodity trade,market for sugarcane,Growing of sugar cane
+435,en,hard,sucrose feedstock cultivation biomass supply chain raw material throughput,market for sugarcane,Growing of sugar cane
+436,en,very hard,bioethanol feedstock for renewable transport fuels,market for sugarcane,Growing of sugar cane
+437,en,easy,diesel import,"diesel, import from RoW",Manufacture of refined petroleum products
+438,en,medium,imported fossil fuel,"diesel, import from RoW",Manufacture of refined petroleum products
+439,en,hard,ULSD supply chain RoW import refinery blending diesel fuel EN590,"diesel, import from RoW",Manufacture of refined petroleum products
+440,en,very hard,marine freight propulsion fuels,"diesel, import from RoW",Manufacture of refined petroleum products
+441,en,easy,o-phenylene diamine,market for o-phenylene diamine,Manufacture of basic chemicals
+442,en,medium,commercial supply ortho-phenylenediamine,market for o-phenylene diamine,Manufacture of basic chemicals
+443,en,hard,aromatic diamine synthesis o-PDA precursor supply chain CAS 95-54-5 industrial chemical intermediates,market for o-phenylene diamine,Manufacture of basic chemicals
+444,en,very hard,high-performance polymer precursors for flexible printed circuit boards,market for o-phenylene diamine,Manufacture of basic chemicals
+445,en,easy,wheat production Swiss,"wheat grain production, Swiss integrated production, extensive","Growing of cereals (except rice), leguminous crops and oil seeds"
+446,en,medium,wheat cultivation Swiss sustainable farming,"wheat grain production, Swiss integrated production, extensive","Growing of cereals (except rice), leguminous crops and oil seeds"
+447,en,hard,Triticum aestivum cultivation Swiss IP extensive system boundary cradle-to-gate agronomic NPK fertilization regime,"wheat grain production, Swiss integrated production, extensive","Growing of cereals (except rice), leguminous crops and oil seeds"
+448,en,very hard,gluten-based biopolymer feedstock for biodegradable packaging,"wheat grain production, Swiss integrated production, extensive","Growing of cereals (except rice), leguminous crops and oil seeds"
+449,en,easy,freight lorry refrigeration,"transport, freight, lorry with refrigeration machine, 7.5-16 ton, diesel, EURO 4, CO2, liq. ref., cooling",Freight transport by road
+450,en,medium,refrigerated diesel truck transport,"transport, freight, lorry with refrigeration machine, 7.5-16 ton, diesel, EURO 4, CO2, liq. ref., cooling",Freight transport by road
+451,en,hard,HDV freight transport Euro IV diesel refrigerated lorry 7.5-16t CO2 liq. refrigerant cooling system,"transport, freight, lorry with refrigeration machine, 7.5-16 ton, diesel, EURO 4, CO2, liq. ref., cooling",Freight transport by road
+452,en,very hard,cold chain logistics for perishable pharmaceuticals distribution,"transport, freight, lorry with refrigeration machine, 7.5-16 ton, diesel, EURO 4, CO2, liq. ref., cooling",Freight transport by road
+453,en,easy,sewage sludge anaerobic digestion,treatment of sewage sludge by anaerobic digestion,Treatment and disposal of non-hazardous waste
+454,en,medium,biogas generation from wastewater solids,treatment of sewage sludge by anaerobic digestion,Treatment and disposal of non-hazardous waste
+455,en,hard,anaerobic digestion of municipal biosolids AD reactor sludge stabilization,treatment of sewage sludge by anaerobic digestion,Treatment and disposal of non-hazardous waste
+456,en,very hard,biogas generation from organic waste streams in wastewater resource recovery facilities,treatment of sewage sludge by anaerobic digestion,Treatment and disposal of non-hazardous waste
+457,en,easy,bottom ash treatment polystyrene slag,"treatment of bottom ash, MSWI[F]-WWT-SLF, waste polystyrene, slag compartment",Treatment and disposal of non-hazardous waste
+458,en,medium,municipal solid waste incineration ash processing,"treatment of bottom ash, MSWI[F]-WWT-SLF, waste polystyrene, slag compartment",Treatment and disposal of non-hazardous waste
+459,en,hard,MSWI bottom ash hydrodynamic separation WWT-SLF polystyrene polymer slag vitrification,"treatment of bottom ash, MSWI[F]-WWT-SLF, waste polystyrene, slag compartment",Treatment and disposal of non-hazardous waste
+460,en,very hard,recovery pathways for vitrified municipal solid waste residues in construction aggregates,"treatment of bottom ash, MSWI[F]-WWT-SLF, waste polystyrene, slag compartment",Treatment and disposal of non-hazardous waste
+461,en,easy,bicycle market,market for bicycle,Manufacture of bicycles and invalid carriages
+462,en,medium,bicycle supply chain,market for bicycle,Manufacture of bicycles and invalid carriages
+463,en,hard,ISO 4210 compliant cycle manufacturing market allocation,market for bicycle,Manufacture of bicycles and invalid carriages
+464,en,very hard,human-powered urban mobility systems,market for bicycle,Manufacture of bicycles and invalid carriages
+465,en,easy,nonwoven polypropylene textile,"textile production, nonwoven polypropylene, spunbond",Preparation and spinning of textile fibres
+466,en,medium,polypropylene fabric manufacturing spunlaid,"textile production, nonwoven polypropylene, spunbond",Preparation and spinning of textile fibres
+467,en,hard,PP spunbond nonwoven fabric extrusion meltblown polymerization isotactic polypropylene LCA,"textile production, nonwoven polypropylene, spunbond",Preparation and spinning of textile fibres
+468,en,very hard,medical-grade surgical mask components,"textile production, nonwoven polypropylene, spunbond",Preparation and spinning of textile fibres
+469,en,easy,electricity oil,"electricity production, oil","Electric power generation, transmission and distribution"
+470,en,medium,oil-fired power generation,"electricity production, oil","Electric power generation, transmission and distribution"
+471,en,hard,thermal power generation oil-fired CHP plant IEC 60034-1 API gravity fuel oil combustion,"electricity production, oil","Electric power generation, transmission and distribution"
+472,en,very hard,backup power supply for data centers,"electricity production, oil","Electric power generation, transmission and distribution"
+473,en,easy,bottom ash heat carrier liquid,"market for bottom ash, MSWI[F]-WWT, heat carrier liquid, 40% C3H8O2",Treatment and disposal of non-hazardous waste
+474,en,medium,municipal solid waste incineration residue,"market for bottom ash, MSWI[F]-WWT, heat carrier liquid, 40% C3H8O2",Treatment and disposal of non-hazardous waste
+475,en,hard,MSWI fly ash valorization bottom ash recovery glycol-based heat transfer fluid 40% propylene glycol,"market for bottom ash, MSWI[F]-WWT, heat carrier liquid, 40% C3H8O2",Treatment and disposal of non-hazardous waste
+476,en,very hard,thermal energy recovery in waste-to-energy plants for district heating systems,"market for bottom ash, MSWI[F]-WWT, heat carrier liquid, 40% C3H8O2",Treatment and disposal of non-hazardous waste
+477,en,easy,waste glass treatment landfill,"treatment of waste glass, unsanitary landfill, moist infiltration class (300mm)",Treatment and disposal of non-hazardous waste
+478,en,medium,waste glass disposal landfill infiltration,"treatment of waste glass, unsanitary landfill, moist infiltration class (300mm)",Treatment and disposal of non-hazardous waste
+479,en,hard,unsanitary landfill leachate management waste glass post-consumer cullet infiltration depth 300mm LCA treatment process,"treatment of waste glass, unsanitary landfill, moist infiltration class (300mm)",Treatment and disposal of non-hazardous waste
+480,en,very hard,post-consumer glass cullet management in urban infrastructure resilience,"treatment of waste glass, unsanitary landfill, moist infiltration class (300mm)",Treatment and disposal of non-hazardous waste
+481,en,easy,sodium chloride powder,"market for sodium chloride, powder",Extraction of salt
+482,en,medium,bulk salt supply,"market for sodium chloride, powder",Extraction of salt
+483,en,hard,NaCl bulk crystalline extraction brine evaporation salt refining,"market for sodium chloride, powder",Extraction of salt
+484,en,very hard,electrolyte formulation for industrial chlor-alkali processes,"market for sodium chloride, powder",Extraction of salt
+485,en,easy,metal working machine,"market for metal working machine, unspecified",Manufacture of metal-forming machinery and machine tools
+486,en,medium,metal fabrication equipment market,"market for metal working machine, unspecified",Manufacture of metal-forming machinery and machine tools
+487,en,hard,CNC machining tool market OR machine tool manufacturing sector OR ISO 23125 compliant metal cutting equipment,"market for metal working machine, unspecified",Manufacture of metal-forming machinery and machine tools
+488,en,very hard,precision machining equipment for aerospace component fabrication,"market for metal working machine, unspecified",Manufacture of metal-forming machinery and machine tools
+489,en,easy,sodium phenolate,sodium phenolate production,Manufacture of basic chemicals
+490,en,medium,phenol sodium salt manufacturing,sodium phenolate production,Manufacture of basic chemicals
+491,en,hard,phenol sodium salt synthesis via NaOH phenolate intermediate route,sodium phenolate production,Manufacture of basic chemicals
+492,en,very hard,phenolic resin synthesis for high-performance composites,sodium phenolate production,Manufacture of basic chemicals
+493,en,easy,desktop computer without screen,"market for computer, desktop, without screen",Manufacture of computers and peripheral equipment
+494,en,medium,desktop PC supply,"market for computer, desktop, without screen",Manufacture of computers and peripheral equipment
+495,en,hard,WEEE-compliant desktop chassis assembly excluding display units,"market for computer, desktop, without screen",Manufacture of computers and peripheral equipment
+496,en,very hard,high-performance computing hardware for scientific simulations,"market for computer, desktop, without screen",Manufacture of computers and peripheral equipment
+497,en,easy,MSWI residues wastewater GGBFS,"market for residues, MSWI-WWT, WW from GGBFS production",Treatment and disposal of non-hazardous waste
+498,en,medium,wastewater treatment residues from slag manufacturing,"market for residues, MSWI-WWT, WW from GGBFS production",Treatment and disposal of non-hazardous waste
+499,en,hard,municipal solid waste incineration leachate treatment residues GGBFS slag wastewater management,"market for residues, MSWI-WWT, WW from GGBFS production",Treatment and disposal of non-hazardous waste
+500,en,very hard,supplementary cementitious materials in low-carbon concrete formulations,"market for residues, MSWI-WWT, WW from GGBFS production",Treatment and disposal of non-hazardous waste
+501,en,easy,energy metal working,"market for energy and auxilliary inputs, metal working factory",Manufacture of other fabricated metal products; metalworking service activit
+502,en,medium,energy supply metal fabrication plant,"market for energy and auxilliary inputs, metal working factory",Manufacture of other fabricated metal products; metalworking service activit
+503,en,hard,auxiliary energy inputs for metal fabrication processes in MSME manufacturing,"market for energy and auxilliary inputs, metal working factory",Manufacture of other fabricated metal products; metalworking service activit
+504,en,very hard,precision-machined aerospace components energy consumption,"market for energy and auxilliary inputs, metal working factory",Manufacture of other fabricated metal products; metalworking service activit
+505,en,easy,air compressor screw compressor,"air compressor production, screw-type compressor, 300kW","Manufacture of other pumps, compressors, taps and valves"
+506,en,medium,rotary screw air compressor manufacturing,"air compressor production, screw-type compressor, 300kW","Manufacture of other pumps, compressors, taps and valves"
+507,en,hard,screw compressor manufacturing process 300 kW IEC 60034-1 ISO 1217 air end fabrication,"air compressor production, screw-type compressor, 300kW","Manufacture of other pumps, compressors, taps and valves"
+508,en,very hard,industrial refrigeration system components for large-scale manufacturing,"air compressor production, screw-type compressor, 300kW","Manufacture of other pumps, compressors, taps and valves"
+509,en,easy,exhaust air valve treatment,"treatment of used exhaust air valve, in-wall housing, plastic/steel, DN 125",Materials recovery
+510,en,medium,used ventilation valve recycling,"treatment of used exhaust air valve, in-wall housing, plastic/steel, DN 125",Materials recovery
+511,en,hard,end-of-life management HVAC exhaust valve DN125 plastic-steel composite pyrolysis LCA,"treatment of used exhaust air valve, in-wall housing, plastic/steel, DN 125",Materials recovery
+512,en,very hard,airflow regulation components in HVAC systems maintenance,"treatment of used exhaust air valve, in-wall housing, plastic/steel, DN 125",Materials recovery
+513,en,easy,thermocompression electricity press,"market for thermocompression, electricity use, 200 – 500 t press, 120 °C, 20 minutes cycle",Manufacture of plastics products
+514,en,medium,electric hot pressing 200-500 ton cycle,"market for thermocompression, electricity use, 200 – 500 t press, 120 °C, 20 minutes cycle",Manufacture of plastics products
+515,en,hard,thermocompression molding electricity consumption 200-500 ton hydraulic press 120°C 20 min cycle time,"market for thermocompression, electricity use, 200 – 500 t press, 120 °C, 20 minutes cycle",Manufacture of plastics products
+516,en,very hard,high-strength laminated composites for aerospace structural bonding,"market for thermocompression, electricity use, 200 – 500 t press, 120 °C, 20 minutes cycle",Manufacture of plastics products
+517,en,easy,electric scooter without battery,"market for electric scooter, without battery",Manufacture of motorcycles
+518,en,medium,electric kick scooter supply,"market for electric scooter, without battery",Manufacture of motorcycles
+519,en,hard,e-scooter chassis assembly excluding Li-ion battery integration,"market for electric scooter, without battery",Manufacture of motorcycles
+520,en,very hard,lightweight urban micromobility chassis manufacturing,"market for electric scooter, without battery",Manufacture of motorcycles
+521,en,easy,natural gas pressure reduction,"natural gas pressure reduction, from high to low pressure",Manufacture of gas; distribution of gaseous fuels through mains
+522,en,medium,gas pressure regulation high to low,"natural gas pressure reduction, from high to low pressure",Manufacture of gas; distribution of gaseous fuels through mains
+523,en,hard,NG transmission pressure letdown valve operation CH4 decompression station,"natural gas pressure reduction, from high to low pressure",Manufacture of gas; distribution of gaseous fuels through mains
+524,en,very hard,gas transmission network balancing for residential heating systems,"natural gas pressure reduction, from high to low pressure",Manufacture of gas; distribution of gaseous fuels through mains
+525,en,easy,benzo diazole production,benzo[thia]diazole-compound production,Manufacture of pesticides and other agrochemical products
+526,en,medium,benzothiadiazole chemical synthesis,benzo[thia]diazole-compound production,Manufacture of pesticides and other agrochemical products
+527,en,hard,heterocyclic aromatic amine synthesis benzo[d]thiazole intermediate CAS 95-16-9 batch reactor oxidative cyclization,benzo[thia]diazole-compound production,Manufacture of pesticides and other agrochemical products
+528,en,very hard,UV-stabilized polymer additives for outdoor photovoltaic encapsulants,benzo[thia]diazole-compound production,Manufacture of pesticides and other agrochemical products
+529,en,easy,mint seedling production,"mint seedling production, for planting",Plant propagation
+530,en,medium,mint plant propagation,"mint seedling production, for planting",Plant propagation
+531,en,hard,nursery propagation Mentha sp. clonal micropropagation substrate sterilization nutrient solution formulation,"mint seedling production, for planting",Plant propagation
+532,en,very hard,aromatic herb propagation inputs for flavor extraction industries,"mint seedling production, for planting",Plant propagation
+533,en,easy,wood chips furnace,"market for furnace, wood chips, average storage area, 300kW","Manufacture of ovens, furnaces and furnace burners"
+534,en,medium,wood chip boiler 300kW average storage,"market for furnace, wood chips, average storage area, 300kW","Manufacture of ovens, furnaces and furnace burners"
+535,en,hard,biomass boiler 300kW thermal output wood chip fuel supply chain LCA system boundary,"market for furnace, wood chips, average storage area, 300kW","Manufacture of ovens, furnaces and furnace burners"
+536,en,very hard,biomass thermal energy systems for decentralized district heating,"market for furnace, wood chips, average storage area, 300kW","Manufacture of ovens, furnaces and furnace burners"
+537,en,easy,potato haulm cutting,market for potato haulm cutting,Support activities for crop production
+538,en,medium,potato vine removal,market for potato haulm cutting,Support activities for crop production
+539,en,hard,mechanized Solanum tuberosum haulm biomass severance market,market for potato haulm cutting,Support activities for crop production
+540,en,very hard,straw biomass management for root crop residue valorization,market for potato haulm cutting,Support activities for crop production
+541,en,easy,used capacitor treatment hazardous waste incineration,"treatment of used capacitor, to hazardous waste incineration, with energy recovery",Treatment and disposal of hazardous waste
+542,en,medium,disposal of spent capacitors hazardous incineration,"treatment of used capacitor, to hazardous waste incineration, with energy recovery",Treatment and disposal of hazardous waste
+543,en,hard,end-of-life capacitor management hazardous waste thermal treatment energy recovery MSWI flue gas cleaning,"treatment of used capacitor, to hazardous waste incineration, with energy recovery",Treatment and disposal of hazardous waste
+544,en,very hard,high-voltage power electronics end-of-life thermal valorization,"treatment of used capacitor, to hazardous waste incineration, with energy recovery",Treatment and disposal of hazardous waste
+545,en,easy,diesel machine operation,"machine operation, diesel, < 18.64 kW, high load factor",Site preparation
+546,en,medium,diesel engine running under heavy load,"machine operation, diesel, < 18.64 kW, high load factor",Site preparation
+547,en,hard,compression ignition engine operation sub-18.64 kW high load utilization factor,"machine operation, diesel, < 18.64 kW, high load factor",Site preparation
+548,en,very hard,small-scale agricultural irrigation pump energy consumption,"machine operation, diesel, < 18.64 kW, high load factor",Site preparation
+549,en,easy,electricity high voltage MZ,"electricity, high voltage, import from MZ","Electric power generation, transmission and distribution"
+550,en,medium,imported high voltage power Mozambique,"electricity, high voltage, import from MZ","Electric power generation, transmission and distribution"
+551,en,hard,HV AC grid import Mozambique 400 kV transmission network electricity delivery,"electricity, high voltage, import from MZ","Electric power generation, transmission and distribution"
+552,en,very hard,off-grid renewable energy integration in Southern African industrial clusters,"electricity, high voltage, import from MZ","Electric power generation, transmission and distribution"
+553,en,easy,intermodal shipping container operation,"market for operation, intermodal shipping container",Other transportation support activities
+554,en,medium,intermodal freight container transport,"market for operation, intermodal shipping container",Other transportation support activities
+555,en,hard,ISO 668 compliant intermodal container logistics operation LCA,"market for operation, intermodal shipping container",Other transportation support activities
+556,en,very hard,global logistics infrastructure for modular freight transport systems,"market for operation, intermodal shipping container",Other transportation support activities
+557,en,easy,natural gas micro gas turbine,"natural gas, burned in micro gas turbine, 100kWe","Electric power generation, transmission and distribution"
+558,en,medium,microturbine natural gas combustion,"natural gas, burned in micro gas turbine, 100kWe","Electric power generation, transmission and distribution"
+559,en,hard,NG combustion microturbine 100 kWe CHP ISO 3046-1 LHV natural gas,"natural gas, burned in micro gas turbine, 100kWe","Electric power generation, transmission and distribution"
+560,en,very hard,distributed combined heat and power systems for commercial buildings,"natural gas, burned in micro gas turbine, 100kWe","Electric power generation, transmission and distribution"
+561,en,easy,peanut seed production,"peanut seed production, for sowing",Seed processing for propagation
+562,en,medium,groundnut seed cultivation,"peanut seed production, for sowing",Seed processing for propagation
+563,en,hard,Arachis hypogaea seed propagation agronomic inputs LCA inventory,"peanut seed production, for sowing",Seed processing for propagation
+564,en,very hard,legume crop rotation input for nitrogen fixation enhancement,"peanut seed production, for sowing",Seed processing for propagation
+565,en,easy,waste plastic landfill,"treatment of residues, MSWI[F], waste plastic, consumer electronics, residual material landfill",Treatment and disposal of hazardous waste
+566,en,medium,municipal solid waste incineration plastic e-waste landfill disposal,"treatment of residues, MSWI[F], waste plastic, consumer electronics, residual material landfill",Treatment and disposal of hazardous waste
+567,en,hard,MSWI fly ash stabilization plastic e-waste pyrolysis residual landfill disposal,"treatment of residues, MSWI[F], waste plastic, consumer electronics, residual material landfill",Treatment and disposal of hazardous waste
+568,en,very hard,post-consumer electronic polymer recovery for circular urban mining and landfill diversion strategies,"treatment of residues, MSWI[F], waste plastic, consumer electronics, residual material landfill",Treatment and disposal of hazardous waste
+569,en,easy,sewage sludge ammonium paratungstate,"market for sewage sludge, 75% water, WWT, WW from ammonium paratungstate production",Treatment and disposal of non-hazardous waste
+570,en,medium,treated biosolids from ammonium tungsten processing,"market for sewage sludge, 75% water, WWT, WW from ammonium paratungstate production",Treatment and disposal of non-hazardous waste
+571,en,hard,activated sludge biosolids 75% moisture wastewater treatment ammonium paratungstate effluent recovery,"market for sewage sludge, 75% water, WWT, WW from ammonium paratungstate production",Treatment and disposal of non-hazardous waste
+572,en,very hard,rare earth element extraction waste valorization in refractory metal catalyst synthesis,"market for sewage sludge, 75% water, WWT, WW from ammonium paratungstate production",Treatment and disposal of non-hazardous waste
+573,en,easy,sewage sludge wastewater treatment,"market for sewage sludge, 75% water, WWT, rainwater mineral oil storage",Treatment and disposal of non-hazardous waste
+574,en,medium,wastewater biosolids treatment,"market for sewage sludge, 75% water, WWT, rainwater mineral oil storage",Treatment and disposal of non-hazardous waste
+575,en,hard,activated sludge process effluent 75% moisture content WWT mineral oil rainwater harvesting storage tank,"market for sewage sludge, 75% water, WWT, rainwater mineral oil storage",Treatment and disposal of non-hazardous waste
+576,en,very hard,phosphorus recovery from biosolids for fertilizer formulations,"market for sewage sludge, 75% water, WWT, rainwater mineral oil storage",Treatment and disposal of non-hazardous waste
+577,en,easy,cement type I,"market for cement, type I (SM)","Manufacture of cement, lime and plaster"
+578,en,medium,Portland cement supply,"market for cement, type I (SM)","Manufacture of cement, lime and plaster"
+579,en,hard,Portland cement type I SM clinker hydration process,"market for cement, type I (SM)","Manufacture of cement, lime and plaster"
+580,en,very hard,load-bearing concrete infrastructure materials,"market for cement, type I (SM)","Manufacture of cement, lime and plaster"
+581,en,easy,cast iron turning,"market for cast iron removed by turning, primarily roughing, computer numerical controlled",Treatment and coating of metals; machining
+582,en,medium,CNC machining cast iron roughing,"market for cast iron removed by turning, primarily roughing, computer numerical controlled",Treatment and coating of metals; machining
+583,en,hard,CNC rough turning cast iron swarf removal market,"market for cast iron removed by turning, primarily roughing, computer numerical controlled",Treatment and coating of metals; machining
+584,en,very hard,high-precision engine block machining for heavy-duty diesel powertrains,"market for cast iron removed by turning, primarily roughing, computer numerical controlled",Treatment and coating of metals; machining
+585,en,easy,ethylene dichloride production,"ethylene dichloride production, from ethylene chlorination",Manufacture of basic chemicals
+586,en,medium,vinyl chloride intermediate manufacturing,"ethylene dichloride production, from ethylene chlorination",Manufacture of basic chemicals
+587,en,hard,EDC synthesis via direct chlorination of C2H4 using oxychlorination catalysts,"ethylene dichloride production, from ethylene chlorination",Manufacture of basic chemicals
+588,en,very hard,vinyl chloride monomer synthesis for PVC resin manufacturing,"ethylene dichloride production, from ethylene chlorination",Manufacture of basic chemicals
+589,en,easy,offset printing printed paper,"offset printing, per kg printed paper",Printing
+590,en,medium,lithographic printing per kilogram paper,"offset printing, per kg printed paper",Printing
+591,en,hard,"offset lithographic printing process, kg paper throughput, ISO 12647-2 compliant","offset printing, per kg printed paper",Printing
+592,en,very hard,high-volume graphic reproduction processes for mass media publication materials,"offset printing, per kg printed paper",Printing
+593,en,easy,refrigeration machine R134a,"refrigeration machine production, R134a as refrigerant",Manufacture of bodies (coachwork) for motor vehicles; manufacture of traile
+594,en,medium,cooling system manufacturing R134a,"refrigeration machine production, R134a as refrigerant",Manufacture of bodies (coachwork) for motor vehicles; manufacture of traile
+595,en,hard,hermetic compressor assembly R134a HFC-134a refrigerant charge LCA inventory,"refrigeration machine production, R134a as refrigerant",Manufacture of bodies (coachwork) for motor vehicles; manufacture of traile
+596,en,very hard,vapor compression cycle components for domestic appliance thermal management,"refrigeration machine production, R134a as refrigerant",Manufacture of bodies (coachwork) for motor vehicles; manufacture of traile
+597,en,easy,printed wiring board through-hole Pb free,"printed wiring board production, through-hole mounted, unspecified, Pb free",Manufacture of electronic components and boards
+598,en,medium,through-hole circuit board manufacturing lead-free,"printed wiring board production, through-hole mounted, unspecified, Pb free",Manufacture of electronic components and boards
+599,en,hard,Pb-free TH PCB fabrication process IPC-6012 compliant multilayer lamination soldermask application,"printed wiring board production, through-hole mounted, unspecified, Pb free",Manufacture of electronic components and boards
+600,en,very hard,high-reliability consumer electronics assembly materials,"printed wiring board production, through-hole mounted, unspecified, Pb free",Manufacture of electronic components and boards
+601,en,easy,propylene refrigeration cooling,"cooling energy production, at -160 °C, propylene-ethylene-methane compression refrigeration system 1 MW",Steam and air conditioning supply
+602,en,medium,cryogenic cooling energy,"cooling energy production, at -160 °C, propylene-ethylene-methane compression refrigeration system 1 MW",Steam and air conditioning supply
+603,en,hard,cryogenic refrigeration propylene C3H6 ethylene C2H4 methane CH4 compression system LNG temperature -160°C 1 MW cooling energy generation,"cooling energy production, at -160 °C, propylene-ethylene-methane compression refrigeration system 1 MW",Steam and air conditioning supply
+604,en,very hard,cryogenic liquefaction processes for natural gas purification in petrochemical feedstock preparation,"cooling energy production, at -160 °C, propylene-ethylene-methane compression refrigeration system 1 MW",Steam and air conditioning supply
+605,en,easy,impact extrusion steel warm,"market for impact extrusion of steel, warm, 2 strokes","Forging, pressing, stamping and roll-forming of metal; powder metallurgy"
+606,en,medium,warm steel stamping process,"market for impact extrusion of steel, warm, 2 strokes","Forging, pressing, stamping and roll-forming of metal; powder metallurgy"
+607,en,hard,warm impact extrusion process steel 2-stroke cycle cold forging ISO 6507-1,"market for impact extrusion of steel, warm, 2 strokes","Forging, pressing, stamping and roll-forming of metal; powder metallurgy"
+608,en,very hard,high-performance two-stroke engine cylinder components for lightweight powertrain assemblies,"market for impact extrusion of steel, warm, 2 strokes","Forging, pressing, stamping and roll-forming of metal; powder metallurgy"
+609,en,easy,calcium nitrate nutrient supply,nutrient supply from calcium nitrate,Support activities for crop production
+610,en,medium,calcium nitrate fertilizer supply,nutrient supply from calcium nitrate,Support activities for crop production
+611,en,hard,Ca(NO3)2 fertilizer production nutrient release LCA cradle-to-gate nutrient flux,nutrient supply from calcium nitrate,Support activities for crop production
+612,en,very hard,high-yield horticultural substrate nutrient formulations for controlled-release fertilization,nutrient supply from calcium nitrate,Support activities for crop production
+613,en,easy,electric bicycle maintenance,"maintenance, electric bicycle","Sale, maintenance and repair of motorcycles and related parts and accessori"
+614,en,medium,e-bike servicing,"maintenance, electric bicycle","Sale, maintenance and repair of motorcycles and related parts and accessori"
+615,en,hard,e-bike drivetrain lubrication ISO 4210-8 maintenance lifecycle assessment,"maintenance, electric bicycle","Sale, maintenance and repair of motorcycles and related parts and accessori"
+616,en,very hard,electrically assisted personal mobility device upkeep,"maintenance, electric bicycle","Sale, maintenance and repair of motorcycles and related parts and accessori"
+617,en,easy,aircraft freight reefer,"transport, freight, aircraft with reefer, freezing",Freight air transport
+618,en,medium,air cargo refrigerated transport,"transport, freight, aircraft with reefer, freezing",Freight air transport
+619,en,hard,air cargo refrigerated unit load device (ULD) cold chain logistics cryogenic preservation freight transport,"transport, freight, aircraft with reefer, freezing",Freight air transport
+620,en,very hard,cold chain logistics for perishable pharmaceuticals in air freight,"transport, freight, aircraft with reefer, freezing",Freight air transport
+621,en,easy,aluminium steel stranded cable production,"aluminium around steel bi-metal stranded cable production, 3x3.67mm external diameter wire",Manufacture of other fabricated metal products n.e.c.
+622,en,medium,bimetallic aluminum steel cable manufacturing,"aluminium around steel bi-metal stranded cable production, 3x3.67mm external diameter wire",Manufacture of other fabricated metal products n.e.c.
+623,en,hard,Al-encased Fe bi-metallic stranded conductor manufacturing 3x3.67mm dia wire ASTM B231 process,"aluminium around steel bi-metal stranded cable production, 3x3.67mm external diameter wire",Manufacture of other fabricated metal products n.e.c.
+624,en,very hard,overhead power transmission conductor manufacturing for electrical grid infrastructure,"aluminium around steel bi-metal stranded cable production, 3x3.67mm external diameter wire",Manufacture of other fabricated metal products n.e.c.
+625,en,easy,manganese concentrate production,manganese concentrate production,Mining of other non-ferrous metal ores
+626,en,medium,manganese ore processing,manganese concentrate production,Mining of other non-ferrous metal ores
+627,en,hard,Mn ore beneficiation AND hydrometallurgical extraction AND MnO content concentration,manganese concentrate production,Mining of other non-ferrous metal ores
+628,en,very hard,high-strength alloy feedstock for electric vehicle battery cathodes,manganese concentrate production,Mining of other non-ferrous metal ores
+629,en,easy,jute weaving textile,"textile production, jute, weaving",Weaving of textiles
+630,en,medium,jute fabric manufacturing,"textile production, jute, weaving",Weaving of textiles
+631,en,hard,cellulose bast fiber processing jute spinning loom weaving LCA,"textile production, jute, weaving",Weaving of textiles
+632,en,very hard,natural fiber composites for biodegradable geotextiles,"textile production, jute, weaving",Weaving of textiles
+633,en,easy,television production,television production,Manufacture of consumer electronics
+634,en,medium,TV set manufacturing,television production,Manufacture of consumer electronics
+635,en,hard,LCD panel assembly CRT deflection yoke fabrication RoHS-compliant PCB soldering,television production,Manufacture of consumer electronics
+636,en,very hard,flat panel display manufacturing supply chain,television production,Manufacture of consumer electronics
+637,en,easy,polyethylene fleece,"market for fleece, polyethylene",Manufacture of other textiles n.e.c.
+638,en,medium,polyethylene fabric supply,"market for fleece, polyethylene",Manufacture of other textiles n.e.c.
+639,en,hard,LDPE spunbond nonwoven extrusion polyethylene terephthalate fleece market,"market for fleece, polyethylene",Manufacture of other textiles n.e.c.
+640,en,very hard,thermal insulation layers in outdoor performance apparel,"market for fleece, polyethylene",Manufacture of other textiles n.e.c.
+641,en,easy,metaldehyde market,market for metaldehyde,Manufacture of pesticides and other agrochemical products
+642,en,medium,metaldehyde supply chain,market for metaldehyde,Manufacture of pesticides and other agrochemical products
+643,en,hard,Agrochemical sector metaldehyde synthesis CAS 108-62-3 LCI inventory,market for metaldehyde,Manufacture of pesticides and other agrochemical products
+644,en,very hard,slug pellet molluscicide formulation for agricultural gastropod control,market for metaldehyde,Manufacture of pesticides and other agrochemical products
+645,en,easy,vacuum cleaner production,vacuum cleaner production,Manufacture of domestic appliances
+646,en,medium,household appliance manufacturing,vacuum cleaner production,Manufacture of domestic appliances
+647,en,hard,assembly process of electric motor components for vacuum cleaner manufacturing,vacuum cleaner production,Manufacture of domestic appliances
+648,en,very hard,domestic air filtration appliance manufacturing,vacuum cleaner production,Manufacture of domestic appliances
+649,en,easy,freight lorry refrigeration diesel,"market for transport, freight, lorry with refrigeration machine, 7.5-16 ton, diesel, EURO 3, CO2, liq. ref., cooling",Freight transport by road
+650,en,medium,diesel refrigerated truck transport,"market for transport, freight, lorry with refrigeration machine, 7.5-16 ton, diesel, EURO 3, CO2, liq. ref., cooling",Freight transport by road
+651,en,hard,EURO 3 diesel-powered refrigerated freight truck 7.5-16t CO2 emissions liquid refrigerant transport logistics,"market for transport, freight, lorry with refrigeration machine, 7.5-16 ton, diesel, EURO 3, CO2, liq. ref., cooling",Freight transport by road
+652,en,very hard,cold chain logistics for perishable food distribution diesel refrigerated transport EURO 3 emissions,"market for transport, freight, lorry with refrigeration machine, 7.5-16 ton, diesel, EURO 3, CO2, liq. ref., cooling",Freight transport by road
+653,en,easy,shredder residue treatment incineration,"treatment of residue from shredder fraction from manual dismantling, municipal incineration",Treatment and disposal of non-hazardous waste
+654,en,medium,processing of manual dismantling shredder waste incineration,"treatment of residue from shredder fraction from manual dismantling, municipal incineration",Treatment and disposal of non-hazardous waste
+655,en,hard,"MSW-SF residue thermal valorization via mass burn incineration, manual dismantling shreddate treatment","treatment of residue from shredder fraction from manual dismantling, municipal incineration",Treatment and disposal of non-hazardous waste
+656,en,very hard,secondary raw materials recovery from end-of-life vehicle dismantling for thermal valorization,"treatment of residue from shredder fraction from manual dismantling, municipal incineration",Treatment and disposal of non-hazardous waste
+657,en,easy,trout production lake,"trout, production in semi-intensive system, in lake",Freshwater aquaculture
+658,en,medium,rainbow trout farming lake,"trout, production in semi-intensive system, in lake",Freshwater aquaculture
+659,en,hard,Oncorhynchus mykiss aquaculture semi-intensive lacustrine system LCA inventory,"trout, production in semi-intensive system, in lake",Freshwater aquaculture
+660,en,very hard,cold-water aquaculture feedstock for omega-3 enriched nutraceuticals,"trout, production in semi-intensive system, in lake",Freshwater aquaculture
+661,en,easy,solid oxide fuel cell maintenance,"maintenance, solid oxide fuel cell 125kW electrical, future",Repair of electrical equipment
+662,en,medium,solid oxide fuel cell upkeep 125kW advanced,"maintenance, solid oxide fuel cell 125kW electrical, future",Repair of electrical equipment
+663,en,hard,SOFC 125kW preventive maintenance protocol future scenario LCA,"maintenance, solid oxide fuel cell 125kW electrical, future",Repair of electrical equipment
+664,en,very hard,stationary combined heat and power system component refurbishment,"maintenance, solid oxide fuel cell 125kW electrical, future",Repair of electrical equipment
+665,en,easy,carrot organic production,"carrot production, organic, plain region","Growing of vegetables and melons, roots and tubers"
+666,en,medium,organic carrot farming flatlands,"carrot production, organic, plain region","Growing of vegetables and melons, roots and tubers"
+667,en,hard,"organic Daucus carota cultivation, open field agroecosystem, arable land LCA inventory","carrot production, organic, plain region","Growing of vegetables and melons, roots and tubers"
+668,en,very hard,biodegradable root vegetable feedstock for plant-based meat analogues,"carrot production, organic, plain region","Growing of vegetables and melons, roots and tubers"
+669,en,easy,spelt grain production,"spelt grain production, conventional, plain region","Growing of cereals (except rice), leguminous crops and oil seeds"
+670,en,medium,heritage wheat cultivation plain area,"spelt grain production, conventional, plain region","Growing of cereals (except rice), leguminous crops and oil seeds"
+671,en,hard,Triticum spelta cultivation agroecosystem conventional tillage plain agroclimatic zone LCA inventory,"spelt grain production, conventional, plain region","Growing of cereals (except rice), leguminous crops and oil seeds"
+672,en,very hard,ancient grain cultivation for artisanal wholegrain bakery products,"spelt grain production, conventional, plain region","Growing of cereals (except rice), leguminous crops and oil seeds"
+673,en,easy,deep well closure geothermal,"deep well closure, for geothermal power, onshore, 6000m",Support activities for other mining and quarrying
+674,en,medium,geothermal well sealing onshore,"deep well closure, for geothermal power, onshore, 6000m",Support activities for other mining and quarrying
+675,en,hard,geothermal well plugging abandonment onshore >5000m depth cement slurry emplacement LCA,"deep well closure, for geothermal power, onshore, 6000m",Support activities for other mining and quarrying
+676,en,very hard,enhanced geothermal system decommissioning for renewable baseload integration,"deep well closure, for geothermal power, onshore, 6000m",Support activities for other mining and quarrying
+677,en,easy,vegetable oil refined,"market for vegetable oil, refined",Manufacture of vegetable and animal oils and fats
+678,en,medium,refined plant oil supply,"market for vegetable oil, refined",Manufacture of vegetable and animal oils and fats
+679,en,hard,refined triglyceride extraction oleochemical feedstock market,"market for vegetable oil, refined",Manufacture of vegetable and animal oils and fats
+680,en,very hard,biodiesel feedstock supply chain,"market for vegetable oil, refined",Manufacture of vegetable and animal oils and fats
+681,en,easy,magnesium reuse hafnium sponge,"magnesium, for reuse in hafnium sponge production, to generic market for magnesium",Manufacture of basic precious and other non-ferrous metals
+682,en,medium,recycled magnesium for hafnium sponge,"magnesium, for reuse in hafnium sponge production, to generic market for magnesium",Manufacture of basic precious and other non-ferrous metals
+683,en,hard,Mg recycling loop for Hf sponge synthesis market allocation,"magnesium, for reuse in hafnium sponge production, to generic market for magnesium",Manufacture of basic precious and other non-ferrous metals
+684,en,very hard,high-performance aerospace alloy feedstock for neutron absorption components,"magnesium, for reuse in hafnium sponge production, to generic market for magnesium",Manufacture of basic precious and other non-ferrous metals
+685,en,easy,paper machine market,market for paper machine,Manufacture of other special-purpose machinery
+686,en,medium,paper manufacturing equipment,market for paper machine,Manufacture of other special-purpose machinery
+687,en,hard,PM manufacturing process lifecycle OR machine tool fabrication for paper production,market for paper machine,Manufacture of other special-purpose machinery
+688,en,very hard,high-speed cellulose web formation equipment for graphic paper manufacturing,market for paper machine,Manufacture of other special-purpose machinery
+689,en,easy,cocoons market,market for cocoons,Raising of other animals
+690,en,medium,silk cocoon supply,market for cocoons,Raising of other animals
+691,en,hard,sericulture filament extraction raw silk cocoon yield LCA,market for cocoons,Raising of other animals
+692,en,very hard,silk-based biomedical scaffold manufacturing,market for cocoons,Raising of other animals
+693,en,easy,cotton dyeing batch,"batch dyeing, fibre, cotton",Finishing of textiles
+694,en,medium,cotton fabric color treatment,"batch dyeing, fibre, cotton",Finishing of textiles
+695,en,hard,reactive dyeing batch process cotton fibers LCIA,"batch dyeing, fibre, cotton",Finishing of textiles
+696,en,very hard,natural fiber coloration techniques for high-end textile manufacturing,"batch dyeing, fibre, cotton",Finishing of textiles
+697,en,easy,miscanthus production,miscanthus production,Growing of other perennial crops
+698,en,medium,perennial biomass cultivation,miscanthus production,Growing of other perennial crops
+699,en,hard,perennial C4 biomass cultivation miscanthus x giganteus LCA cradle-to-gate,miscanthus production,Growing of other perennial crops
+700,en,very hard,biomass feedstock for bio-based composite panels,miscanthus production,Growing of other perennial crops
+701,en,easy,natural gas high pressure,"natural gas, high pressure, import from CA",Manufacture of gas; distribution of gaseous fuels through mains
+702,en,medium,compressed methane import California,"natural gas, high pressure, import from CA",Manufacture of gas; distribution of gaseous fuels through mains
+703,en,hard,NG pipeline transmission CA import high-pressure CH4 LCI dataset,"natural gas, high pressure, import from CA",Manufacture of gas; distribution of gaseous fuels through mains
+704,en,very hard,combined cycle gas turbine power generation fuel sourcing,"natural gas, high pressure, import from CA",Manufacture of gas; distribution of gaseous fuels through mains
+705,en,easy,fatty alcohol sulfate palm kernel oil,"fatty alcohol sulfate production, from palm kernel oil","Manufacture of soap and detergents, cleaning and polishing preparations, pe"
+706,en,medium,sulfated fatty alcohols from palm oil,"fatty alcohol sulfate production, from palm kernel oil","Manufacture of soap and detergents, cleaning and polishing preparations, pe"
+707,en,hard,SLES synthesis PKO feedstock sulfonation process LCI,"fatty alcohol sulfate production, from palm kernel oil","Manufacture of soap and detergents, cleaning and polishing preparations, pe"
+708,en,very hard,anionic surfactants in personal care formulations from renewable feedstocks,"fatty alcohol sulfate production, from palm kernel oil","Manufacture of soap and detergents, cleaning and polishing preparations, pe"
+709,en,easy,aircraft freight transport,"transport, freight, aircraft, dedicated freight, very short haul",Passenger air transport
+710,en,medium,air cargo short distance transport,"transport, freight, aircraft, dedicated freight, very short haul",Passenger air transport
+711,en,hard,LCA freight aviation short-range dedicated payload transport aircraft fuel consumption ICAO DOC 9284,"transport, freight, aircraft, dedicated freight, very short haul",Passenger air transport
+712,en,very hard,last-mile logistics airlift for perishable pharmaceuticals distribution,"transport, freight, aircraft, dedicated freight, very short haul",Passenger air transport
+713,en,easy,leachate treatment waste plastic recycling,"treatment of leachate, SLF, cake from recycling of waste plastic, WEEE, wastewater treatment",Sewerage
+714,en,medium,leachate processing sludge recycling,"treatment of leachate, SLF, cake from recycling of waste plastic, WEEE, wastewater treatment",Sewerage
+715,en,hard,leachate treatment SLF stabilization cake WEEE plastic recycling effluent biotreatment anaerobic digestion,"treatment of leachate, SLF, cake from recycling of waste plastic, WEEE, wastewater treatment",Sewerage
+716,en,very hard,recovery of secondary polymers for electronic enclosure manufacturing,"treatment of leachate, SLF, cake from recycling of waste plastic, WEEE, wastewater treatment",Sewerage
+717,en,easy,hard coal market,"hard coal, run-of-mine to market for hard coal",Mining of hard coal
+718,en,medium,bituminous coal supply chain,"hard coal, run-of-mine to market for hard coal",Mining of hard coal
+719,en,hard,bituminous coal ROM extraction to dispatch logistics LHV MJ/kg,"hard coal, run-of-mine to market for hard coal",Mining of hard coal
+720,en,very hard,thermal power generation fuel logistics,"hard coal, run-of-mine to market for hard coal",Mining of hard coal
+721,en,easy,bottom ash waste steel,"market for bottom ash, MSWI[F], waste steel",Treatment and disposal of non-hazardous waste
+722,en,medium,municipal solid waste incineration residue steel scrap,"market for bottom ash, MSWI[F], waste steel",Treatment and disposal of non-hazardous waste
+723,en,hard,municipal solid waste incineration bottom ash recovery MSWI slag ferrous metal separation,"market for bottom ash, MSWI[F], waste steel",Treatment and disposal of non-hazardous waste
+724,en,very hard,municipal solid waste incineration residues for secondary aggregate in civil infrastructure,"market for bottom ash, MSWI[F], waste steel",Treatment and disposal of non-hazardous waste
+725,en,easy,aluminium ingot primary,"market for aluminium, primary, ingot",Manufacture of basic precious and other non-ferrous metals
+726,en,medium,primary aluminum smelting,"market for aluminium, primary, ingot",Manufacture of basic precious and other non-ferrous metals
+727,en,hard,primary Al ingot smelting electrolytic refining bauxite Bayer process,"market for aluminium, primary, ingot",Manufacture of basic precious and other non-ferrous metals
+728,en,very hard,lightweight aerospace structural components,"market for aluminium, primary, ingot",Manufacture of basic precious and other non-ferrous metals
+729,en,easy,iron pellet production,iron pellet production,Manufacture of basic iron and steel
+730,en,medium,sintered iron pellets,iron pellet production,Manufacture of basic iron and steel
+731,en,hard,DR pelletizing sintering iron ore beneficiation Fe2O3 fluxing agents agglomeration,iron pellet production,Manufacture of basic iron and steel
+732,en,very hard,blast furnace feedstock for primary steelmaking,iron pellet production,Manufacture of basic iron and steel
+733,en,easy,hydraulic digger production,hydraulic digger production,"Manufacture of machinery for mining, quarrying and construction"
+734,en,medium,excavator manufacturing process,hydraulic digger production,"Manufacture of machinery for mining, quarrying and construction"
+735,en,hard,excavator manufacturing assembly line with hydraulic system integration and ISO 12100 compliance,hydraulic digger production,"Manufacture of machinery for mining, quarrying and construction"
+736,en,very hard,heavy machinery excavation equipment manufacturing,hydraulic digger production,"Manufacture of machinery for mining, quarrying and construction"
+737,en,easy,laser machining metal,"market for laser machining, metal, with CO2-laser, 5000W power",Treatment and coating of metals; machining
+738,en,medium,metal cutting CO2 laser 5000W,"market for laser machining, metal, with CO2-laser, 5000W power",Treatment and coating of metals; machining
+739,en,hard,CO2 laser ablation metal processing 5kW LCA market dataset,"market for laser machining, metal, with CO2-laser, 5000W power",Treatment and coating of metals; machining
+740,en,very hard,precision fabrication of aerospace turbine blade cooling channels,"market for laser machining, metal, with CO2-laser, 5000W power",Treatment and coating of metals; machining
+741,en,easy,cork forestry,cork forestry,Gathering of non-wood forest products
+742,en,medium,cork oak cultivation,cork forestry,Gathering of non-wood forest products
+743,en,hard,Quercus suber silviculture system LCA inventory raw cork biomass harvesting,cork forestry,Gathering of non-wood forest products
+744,en,very hard,natural vibration damping materials for acoustic insulation in sustainable building envelopes,cork forestry,Gathering of non-wood forest products
+745,en,easy,olive production,olive production,Growing of oleaginous fruits
+746,en,medium,olive cultivation process,olive production,Growing of oleaginous fruits
+747,en,hard,Olea europaea cultivation agrochemical input inventory,olive production,Growing of oleaginous fruits
+748,en,very hard,mediterranean table oil yield systems,olive production,Growing of oleaginous fruits
+749,en,easy,printer cable without plugs,"market for cable, printer cable, without plugs",Manufacture of electronic components and boards
+750,en,medium,printer cord supply without connectors,"market for cable, printer cable, without plugs",Manufacture of electronic components and boards
+751,en,hard,printer cable supply chain without connectors IEC 60228 conductor standard polymer extrusion process,"market for cable, printer cable, without plugs",Manufacture of electronic components and boards
+752,en,very hard,peripheral device connectivity wiring for office automation equipment,"market for cable, printer cable, without plugs",Manufacture of electronic components and boards
+753,en,easy,waste polystyrene landfill,"treatment of residues, MSWI[F]-WWT-SLF, waste polystyrene, residual material landfill",Treatment and disposal of hazardous waste
+754,en,medium,municipal solid waste incineration residue disposal,"treatment of residues, MSWI[F]-WWT-SLF, waste polystyrene, residual material landfill",Treatment and disposal of hazardous waste
+755,en,hard,MSWI fly ash stabilization WWT solid landfill polystyrene post-incineration residue management,"treatment of residues, MSWI[F]-WWT-SLF, waste polystyrene, residual material landfill",Treatment and disposal of hazardous waste
+756,en,very hard,post-consumer foam insulation waste management in municipal solid waste incineration residue streams,"treatment of residues, MSWI[F]-WWT-SLF, waste polystyrene, residual material landfill",Treatment and disposal of hazardous waste
+757,en,easy,silky fibre,market for silky fibre,Manufacture of man-made fibres
+758,en,medium,silk textile supply,market for silky fibre,Manufacture of man-made fibres
+759,en,hard,sericulture raw material supply chain OR mulberry leaf biomass input,market for silky fibre,Manufacture of man-made fibres
+760,en,very hard,biodegradable textile composites for luxury apparel,market for silky fibre,Manufacture of man-made fibres
+761,en,easy,bottom ash treatment,"treatment of bottom ash, MSWI-WWT-SLF, waste tin sheet, slag compartment",Treatment and disposal of non-hazardous waste
+762,en,medium,municipal solid waste incineration ash processing,"treatment of bottom ash, MSWI-WWT-SLF, waste tin sheet, slag compartment",Treatment and disposal of non-hazardous waste
+763,en,hard,MSWI bottom ash valorization WWT-SLF slag compartment Sn sheet recovery hazardous waste leachate treatment,"treatment of bottom ash, MSWI-WWT-SLF, waste tin sheet, slag compartment",Treatment and disposal of non-hazardous waste
+764,en,very hard,secondary raw materials recovery from municipal solid waste incineration for construction aggregate substitution,"treatment of bottom ash, MSWI-WWT-SLF, waste tin sheet, slag compartment",Treatment and disposal of non-hazardous waste
+765,en,easy,used shipping container,"market for used intermodal shipping container, 40-foot",Materials recovery
+766,en,medium,secondhand freight container 40ft,"market for used intermodal shipping container, 40-foot",Materials recovery
+767,en,hard,remanufactured ISO 668 40ft TEU container secondary market EoL logistics system boundary,"market for used intermodal shipping container, 40-foot",Materials recovery
+768,en,very hard,modular prefabricated building envelope materials,"market for used intermodal shipping container, 40-foot",Materials recovery
+769,en,easy,clay product packing,"packing, clay product",Packaging activities
+770,en,medium,clay item packaging,"packing, clay product",Packaging activities
+771,en,hard,ceramic packaging system boundary AND kaolin-based container fabrication AND ISO 18604 compliance,"packing, clay product",Packaging activities
+772,en,very hard,ceramic insulation casing manufacturing for high-temperature industrial equipment,"packing, clay product",Packaging activities
+773,en,easy,residential sewer grid,"market for residential sewer grid, 0.087 km",Construction of utility projects
+774,en,medium,domestic wastewater pipeline network,"market for residential sewer grid, 0.087 km",Construction of utility projects
+775,en,hard,"residential wastewater conveyance infrastructure, 87 m sewer main installation, PE-HD pipeline network, EN 1610 compliance","market for residential sewer grid, 0.087 km",Construction of utility projects
+776,en,very hard,urban wastewater infrastructure pipeline systems,"market for residential sewer grid, 0.087 km",Construction of utility projects
+777,en,easy,sodium nitrate purge gas,"purge gas, rich in sodium nitrate to market for sodium nitrate, unrefined",Manufacture of fertilizers and nitrogen compounds
+778,en,medium,sodium nitrate off-gas recovery,"purge gas, rich in sodium nitrate to market for sodium nitrate, unrefined",Manufacture of fertilizers and nitrogen compounds
+779,en,hard,NaNO3-rich purge gas effluent recovery sodium nitrate unrefined market feedstock LCA,"purge gas, rich in sodium nitrate to market for sodium nitrate, unrefined",Manufacture of fertilizers and nitrogen compounds
+780,en,very hard,oxidizing agent supply chain for industrial explosives manufacturing,"purge gas, rich in sodium nitrate to market for sodium nitrate, unrefined",Manufacture of fertilizers and nitrogen compounds
+781,en,easy,expanded vermiculite,expanded vermiculite production,Manufacture of other non-metallic mineral products n.e.c.
+782,en,medium,processed vermiculite manufacturing,expanded vermiculite production,Manufacture of other non-metallic mineral products n.e.c.
+783,en,hard,thermal exfoliation of vermiculite ore for expanded mineral insulation,expanded vermiculite production,Manufacture of other non-metallic mineral products n.e.c.
+784,en,very hard,fire-resistant insulation materials for high-temperature industrial applications,expanded vermiculite production,Manufacture of other non-metallic mineral products n.e.c.
+785,en,easy,sawnwood softwood dried,"sawnwood production, softwood, raw, dried (u=20%)",Sawmilling and planing of wood
+786,en,medium,softwood lumber processing,"sawnwood production, softwood, raw, dried (u=20%)",Sawmilling and planing of wood
+787,en,hard,softwood lumber milling kiln-dried MC20% sawlog debarking veneer yield,"sawnwood production, softwood, raw, dried (u=20%)",Sawmilling and planing of wood
+788,en,very hard,cross-laminated timber panels for modular construction,"sawnwood production, softwood, raw, dried (u=20%)",Sawmilling and planing of wood
+789,en,easy,natural gas car transport,"market for transport, passenger, car, natural gas, medium size, EURO 3",Other passenger land transport
+790,en,medium,natural gas vehicle passenger transport medium car,"market for transport, passenger, car, natural gas, medium size, EURO 3",Other passenger land transport
+791,en,hard,"EURO 3 passenger vehicle fleet NGV market transport, CNG-fueled M1 segment, natural gas combustion, spark ignition engine, medium size car","market for transport, passenger, car, natural gas, medium size, EURO 3",Other passenger land transport
+792,en,very hard,compressed natural gas drivetrain efficiency in urban passenger mobility systems,"market for transport, passenger, car, natural gas, medium size, EURO 3",Other passenger land transport
+793,en,easy,railway track,market for railway track,Construction of roads and railways
+794,en,medium,rail transport infrastructure,market for railway track,Construction of roads and railways
+795,en,hard,rail infrastructure ballast subgrade rail fastening system LCA,market for railway track,Construction of roads and railways
+796,en,very hard,high-speed rail infrastructure components,market for railway track,Construction of roads and railways
+797,en,easy,cyclohexanone production,cyclohexanone production,Manufacture of basic chemicals
+798,en,medium,cyclohexanone synthesis process,cyclohexanone production,Manufacture of basic chemicals
+799,en,hard,KA oil oxidation cyclohexanone synthesis CAPEX LCI,cyclohexanone production,Manufacture of basic chemicals
+800,en,very hard,nylon 6 precursor synthesis for high-performance textile fibers,cyclohexanone production,Manufacture of basic chemicals
+801,en,easy,conveyor belt,market for conveyor belt,Manufacture of lifting and handling equipment
+802,en,medium,industrial belt supply,market for conveyor belt,Manufacture of lifting and handling equipment
+803,en,hard,polymer-based conveyor belting production process,market for conveyor belt,Manufacture of lifting and handling equipment
+804,en,very hard,bulk material handling infrastructure components,market for conveyor belt,Manufacture of lifting and handling equipment
+805,en,easy,sodium phosphate market,market for sodium phosphate,Manufacture of basic chemicals
+806,en,medium,sodium tripolyphosphate supply,market for sodium phosphate,Manufacture of basic chemicals
+807,en,hard,Na3PO4 production market inventory LCI process data,market for sodium phosphate,Manufacture of basic chemicals
+808,en,very hard,detergent formulation phosphorus source for water softening agents,market for sodium phosphate,Manufacture of basic chemicals
+809,en,easy,train passenger long-distance,"market for train, passenger, long-distance",Manufacture of railway locomotives and rolling stock
+810,en,medium,long-distance passenger rail transport,"market for train, passenger, long-distance",Manufacture of railway locomotives and rolling stock
+811,en,hard,EMU rolling stock supply chain LCA long-haul passenger rail transport,"market for train, passenger, long-distance",Manufacture of railway locomotives and rolling stock
+812,en,very hard,high-speed rail infrastructure components for intercity passenger transport systems,"market for train, passenger, long-distance",Manufacture of railway locomotives and rolling stock
+813,en,easy,used electric scooter,"market for used glider, electric scooter",Materials recovery
+814,en,medium,secondhand electric scooter sales,"market for used glider, electric scooter",Materials recovery
+815,en,hard,secondary electric micromobility asset exchange,"market for used glider, electric scooter",Materials recovery
+816,en,very hard,last-mile urban mobility device lifecycle assessment,"market for used glider, electric scooter",Materials recovery
+817,en,easy,impact extrusion steel hot,"impact extrusion of steel, hot, 5 strokes","Forging, pressing, stamping and roll-forming of metal; powder metallurgy"
+818,en,medium,hot forging steel multiple blows,"impact extrusion of steel, hot, 5 strokes","Forging, pressing, stamping and roll-forming of metal; powder metallurgy"
+819,en,hard,hot forging impact extrusion Fe feedstock 5 stroke cycle ASTM A36,"impact extrusion of steel, hot, 5 strokes","Forging, pressing, stamping and roll-forming of metal; powder metallurgy"
+820,en,very hard,high-strength seamless steel fasteners for aerospace assembly,"impact extrusion of steel, hot, 5 strokes","Forging, pressing, stamping and roll-forming of metal; powder metallurgy"
+821,en,easy,salt tailing treatment potash mine landfill,"treatment of salt tailing from potash mine, residual material landfill",Treatment and disposal of hazardous waste
+822,en,medium,potash brine disposal landfill,"treatment of salt tailing from potash mine, residual material landfill",Treatment and disposal of hazardous waste
+823,en,hard,potassium chloride brine tailings management residual landfill disposal potash mining waste treatment,"treatment of salt tailing from potash mine, residual material landfill",Treatment and disposal of hazardous waste
+824,en,very hard,soil amendment for reclamation of saline-affected agricultural lands,"treatment of salt tailing from potash mine, residual material landfill",Treatment and disposal of hazardous waste
+825,en,easy,spodumene production,spodumene production,Mining of other non-ferrous metal ores
+826,en,medium,lithium ore extraction,spodumene production,Mining of other non-ferrous metal ores
+827,en,hard,LiAl(SiO3)2 lithium aluminosilicate extraction spodumene concentrate beneficiation LCA,spodumene production,Mining of other non-ferrous metal ores
+828,en,very hard,electric vehicle battery cathode precursors,spodumene production,Mining of other non-ferrous metal ores
+829,en,easy,sewage sludge treatment,"treatment of sewage sludge, 97% water, WWT, condensate from light oil boiler, landfarming",Treatment and disposal of non-hazardous waste
+830,en,medium,sewage sludge processing land application,"treatment of sewage sludge, 97% water, WWT, condensate from light oil boiler, landfarming",Treatment and disposal of non-hazardous waste
+831,en,hard,activated sludge process effluent dewatering condensate light fuel oil boiler landfarming disposal,"treatment of sewage sludge, 97% water, WWT, condensate from light oil boiler, landfarming",Treatment and disposal of non-hazardous waste
+832,en,very hard,soil amendment for agricultural productivity using biosolids derived from wastewater treatment condensate,"treatment of sewage sludge, 97% water, WWT, condensate from light oil boiler, landfarming",Treatment and disposal of non-hazardous waste
+833,en,easy,waste plastic plaster disposal,"market for waste plastic plaster, for final disposal",Treatment and disposal of non-hazardous waste
+834,en,medium,recycled plastic gypsum disposal,"market for waste plastic plaster, for final disposal",Treatment and disposal of non-hazardous waste
+835,en,hard,post-consumer plastic plaster waste management end-of-life landfill disposal polymer recycling bypass,"market for waste plastic plaster, for final disposal",Treatment and disposal of non-hazardous waste
+836,en,very hard,post-consumer composite panel recycling for building envelope refurbishment,"market for waste plastic plaster, for final disposal",Treatment and disposal of non-hazardous waste
+837,en,easy,bottom ash treatment desktop computer,"treatment of bottom ash, MSWI[F], residue from mechanical treatment, desktop computer, slag compartment",Treatment and disposal of non-hazardous waste
+838,en,medium,municipal solid waste incineration ash processing,"treatment of bottom ash, MSWI[F], residue from mechanical treatment, desktop computer, slag compartment",Treatment and disposal of non-hazardous waste
+839,en,hard,MSWI bottom ash beneficiation mechanical separation desktop computer slag phase residue treatment,"treatment of bottom ash, MSWI[F], residue from mechanical treatment, desktop computer, slag compartment",Treatment and disposal of non-hazardous waste
+840,en,very hard,recycled construction aggregates from municipal solid waste incineration byproducts,"treatment of bottom ash, MSWI[F], residue from mechanical treatment, desktop computer, slag compartment",Treatment and disposal of non-hazardous waste
+841,en,easy,zinc scrap recycled,"zinc scrap, post-consumer, Recycled Content cut-off",Unknown
+842,en,medium,recycled zinc metal,"zinc scrap, post-consumer, Recycled Content cut-off",Unknown
+843,en,hard,"Zn post-consumer scrap recycling, RCU cut-off, secondary raw material recovery, hydrometallurgical refining","zinc scrap, post-consumer, Recycled Content cut-off",Unknown
+844,en,very hard,galvanized steel corrosion resistance in construction cladding,"zinc scrap, post-consumer, Recycled Content cut-off",Unknown
+845,en,easy,anhydrite burned production,"anhydrite production, burned","Manufacture of cement, lime and plaster"
+846,en,medium,calcined gypsum manufacturing,"anhydrite production, burned","Manufacture of cement, lime and plaster"
+847,en,hard,CaSO4·2H2O calcination gypsum dehydration process,"anhydrite production, burned","Manufacture of cement, lime and plaster"
+848,en,very hard,synthetic gypsum-based soil stabilization additives,"anhydrite production, burned","Manufacture of cement, lime and plaster"
+849,en,easy,banana market,market for banana,Growing of tropical and subtropical fruits
+850,en,medium,banana supply chain,market for banana,Growing of tropical and subtropical fruits
+851,en,hard,fresh Musa spp. supply chain LCIA,market for banana,Growing of tropical and subtropical fruits
+852,en,very hard,tropical fruit supply chains for biodegradable packaging additives,market for banana,Growing of tropical and subtropical fruits
+853,en,easy,freight lorry refrigeration diesel,"transport, freight, lorry with refrigeration machine, 7.5-16 ton, diesel, EURO 3, R134a refrigerant, freezing",Freight transport by road
+854,en,medium,diesel refrigerated truck transport,"transport, freight, lorry with refrigeration machine, 7.5-16 ton, diesel, EURO 3, R134a refrigerant, freezing",Freight transport by road
+855,en,hard,EURO 3 diesel lorry freight transport 7.5-16 t R134a refrigeration system cold chain logistics,"transport, freight, lorry with refrigeration machine, 7.5-16 ton, diesel, EURO 3, R134a refrigerant, freezing",Freight transport by road
+856,en,very hard,cold chain logistics for perishable pharmaceuticals in urban distribution,"transport, freight, lorry with refrigeration machine, 7.5-16 ton, diesel, EURO 3, R134a refrigerant, freezing",Freight transport by road
+857,en,easy,organic grape market,"market for grape, organic",Growing of grapes
+858,en,medium,organic vineyard grapes,"market for grape, organic",Growing of grapes
+859,en,hard,Vitis vinifera organic cultivation upstream supply chain LCA,"market for grape, organic",Growing of grapes
+860,en,very hard,organic viticulture inputs for natural wine fermentation,"market for grape, organic",Growing of grapes
+861,en,easy,uranium fuel element production,"uranium fuel element production, enriched 3.8%, for light water reactor",Manufacture of basic chemicals
+862,en,medium,nuclear fuel fabrication light water reactor,"uranium fuel element production, enriched 3.8%, for light water reactor",Manufacture of basic chemicals
+863,en,hard,UO2 pellet fabrication LWR fuel assembly enrichment 3.8% U-235 fuel cycle,"uranium fuel element production, enriched 3.8%, for light water reactor",Manufacture of basic chemicals
+864,en,very hard,pressurized water reactor core fuel fabrication,"uranium fuel element production, enriched 3.8%, for light water reactor",Manufacture of basic chemicals
+865,en,easy,electricity high voltage import,"electricity, high voltage, import from LV","Electric power generation, transmission and distribution"
+866,en,medium,imported high voltage power,"electricity, high voltage, import from LV","Electric power generation, transmission and distribution"
+867,en,hard,HV electrical energy import from low voltage grid distribution system,"electricity, high voltage, import from LV","Electric power generation, transmission and distribution"
+868,en,very hard,bulk power transmission for industrial electrification systems,"electricity, high voltage, import from LV","Electric power generation, transmission and distribution"
+869,en,easy,natural gas pipeline transport,"transport, pipeline, long distance, natural gas",Transport via pipeline
+870,en,medium,natural gas long-haul pipeline transport,"transport, pipeline, long distance, natural gas",Transport via pipeline
+871,en,hard,LNG transmission via high-pressure steel pipeline infrastructure,"transport, pipeline, long distance, natural gas",Transport via pipeline
+872,en,very hard,high-pressure gas transmission for combined cycle power generation,"transport, pipeline, long distance, natural gas",Transport via pipeline
+873,en,easy,organic broccoli market,"market for broccoli, organic","Growing of vegetables and melons, roots and tubers"
+874,en,medium,organic green vegetable supply,"market for broccoli, organic","Growing of vegetables and melons, roots and tubers"
+875,en,hard,organic Brassica oleracea var. italica cultivation system,"market for broccoli, organic","Growing of vegetables and melons, roots and tubers"
+876,en,very hard,cruciferous vegetable inputs for organic ready-to-eat meal formulations,"market for broccoli, organic","Growing of vegetables and melons, roots and tubers"
+877,en,easy,feldspar market,market for feldspar,"Quarrying of stone, sand and clay"
+878,en,medium,feldspar mineral supply,market for feldspar,"Quarrying of stone, sand and clay"
+879,en,hard,feldspar mining beneficiation KAlSi3O8 supply chain LCA,market for feldspar,"Quarrying of stone, sand and clay"
+880,en,very hard,ceramic glaze formulations for advanced porcelain manufacturing,market for feldspar,"Quarrying of stone, sand and clay"
+881,en,easy,abrasive blasting alumina steel,"market for abrasive blasting, alumina, carbon steel substrate",Treatment and coating of metals; machining
+882,en,medium,abrasive cleaning alumina steel surface,"market for abrasive blasting, alumina, carbon steel substrate",Treatment and coating of metals; machining
+883,en,hard,aluminum oxide media blasting on AISI 1018 carbon steel substrate LCA inventory,"market for abrasive blasting, alumina, carbon steel substrate",Treatment and coating of metals; machining
+884,en,very hard,surface preparation techniques for corrosion-resistant marine vessel hulls,"market for abrasive blasting, alumina, carbon steel substrate",Treatment and coating of metals; machining
+885,en,easy,bottom ash MSWI,"market for bottom ash, MSWI[F]-WWT, WW, average",Treatment and disposal of non-hazardous waste
+886,en,medium,municipal solid waste incineration residues,"market for bottom ash, MSWI[F]-WWT, WW, average",Treatment and disposal of non-hazardous waste
+887,en,hard,municipal solid waste incineration bottom ash recovery MSWI[F]-WWT leachate treatment residuals,"market for bottom ash, MSWI[F]-WWT, WW, average",Treatment and disposal of non-hazardous waste
+888,en,very hard,urban construction fill from municipal solid waste incineration residues,"market for bottom ash, MSWI[F]-WWT, WW, average",Treatment and disposal of non-hazardous waste
+889,en,easy,thomas meal nutrient supply,nutrient supply from thomas meal,Support activities for crop production
+890,en,medium,fertilizer input from slag meal,nutrient supply from thomas meal,Support activities for crop production
+891,en,hard,Thomas slag nutrient recovery phosphorus bioavailability CaO flux LCA,nutrient supply from thomas meal,Support activities for crop production
+892,en,very hard,steel slag-based soil amendment for enhanced crop nutrient bioavailability,nutrient supply from thomas meal,Support activities for crop production
+893,en,easy,eucalyptus forestry hardwood,"hardwood forestry, eucalyptus ssp., planted forest management",Silviculture and other forestry activities
+894,en,medium,eucalyptus timber plantation management,"hardwood forestry, eucalyptus ssp., planted forest management",Silviculture and other forestry activities
+895,en,hard,Eucalyptus spp. silviculture plantation management CO2 sequestration biomass yield rotation forestry operations,"hardwood forestry, eucalyptus ssp., planted forest management",Silviculture and other forestry activities
+896,en,very hard,fiberboard raw materials for engineered wood panels in sustainable construction,"hardwood forestry, eucalyptus ssp., planted forest management",Silviculture and other forestry activities
+897,en,easy,fibreboard latex bonded,"market for fibreboard, soft, latex bonded",Manufacture of veneer sheets and wood-based panels
+898,en,medium,soft wood panel latex composite,"market for fibreboard, soft, latex bonded",Manufacture of veneer sheets and wood-based panels
+899,en,hard,HDF fiberboard production latex crosslinking UF resin bonding,"market for fibreboard, soft, latex bonded",Manufacture of veneer sheets and wood-based panels
+900,en,very hard,interior acoustic panel substrates for building retrofit insulation,"market for fibreboard, soft, latex bonded",Manufacture of veneer sheets and wood-based panels
+901,en,easy,wood preservation spray tunnel water-based,"market for wood preservation, spray tunnel/deluging, water-based, outdoor use, no ground contact",Sawmilling and planing of wood
+902,en,medium,wood treatment waterborne outdoor,"market for wood preservation, spray tunnel/deluging, water-based, outdoor use, no ground contact",Sawmilling and planing of wood
+903,en,hard,"aqueous wood preservative application via spray tunnel, non-ground contact, exterior grade treatment, biocide formulation compliance EN 599","market for wood preservation, spray tunnel/deluging, water-based, outdoor use, no ground contact",Sawmilling and planing of wood
+904,en,very hard,weather-resistant timber cladding treatments for elevated decking systems,"market for wood preservation, spray tunnel/deluging, water-based, outdoor use, no ground contact",Sawmilling and planing of wood
+905,en,easy,waste polyvinylchloride landfill,"treatment of waste polyvinylchloride, unsanitary landfill, dry infiltration class (100mm)",Treatment and disposal of non-hazardous waste
+906,en,medium,PVC waste disposal unsanitary dump,"treatment of waste polyvinylchloride, unsanitary landfill, dry infiltration class (100mm)",Treatment and disposal of non-hazardous waste
+907,en,hard,PVC waste management unsanitary landfill leachate infiltration 100mm dry deposition LCA,"treatment of waste polyvinylchloride, unsanitary landfill, dry infiltration class (100mm)",Treatment and disposal of non-hazardous waste
+908,en,very hard,post-consumer rigid polymer disposal methods in construction material lifecycle,"treatment of waste polyvinylchloride, unsanitary landfill, dry infiltration class (100mm)",Treatment and disposal of non-hazardous waste
+909,en,easy,cellulose fibre production,cellulose fibre production,Manufacture of other articles of paper and paperboard
+910,en,medium,plant-based fiber manufacturing,cellulose fibre production,Manufacture of other articles of paper and paperboard
+911,en,hard,pulping process kraft cellulose fiber yield bleaching ECF,cellulose fibre production,Manufacture of other articles of paper and paperboard
+912,en,very hard,biodegradable textile reinforcement for composite panels,cellulose fibre production,Manufacture of other articles of paper and paperboard
+913,en,easy,cement market average,"cement, all types to generic market for cement, unspecified, average","Manufacture of cement, lime and plaster"
+914,en,medium,portland clinker supply,"cement, all types to generic market for cement, unspecified, average","Manufacture of cement, lime and plaster"
+915,en,hard,Portland clinker grinding OPC generic cement market allocation LCA,"cement, all types to generic market for cement, unspecified, average","Manufacture of cement, lime and plaster"
+916,en,very hard,reinforced concrete infrastructure material lifecycle,"cement, all types to generic market for cement, unspecified, average","Manufacture of cement, lime and plaster"
+917,en,easy,window frame wood-metal,"market for window frame, wood-metal, U=1.6 W/m2K",Manufacture of structural metal products
+918,en,medium,composite wood aluminum window frame,"market for window frame, wood-metal, U=1.6 W/m2K",Manufacture of structural metal products
+919,en,hard,hybrid timber-aluminum fenestration frame manufacturing U-value 1.6 W/m²K thermal transmittance,"market for window frame, wood-metal, U=1.6 W/m2K",Manufacture of structural metal products
+920,en,very hard,high-performance fenestration systems with hybrid timber-aluminum profiles for thermal insulation compliance,"market for window frame, wood-metal, U=1.6 W/m2K",Manufacture of structural metal products
+921,en,easy,waste textile residues,"market for residues, MSWI, waste textile, soiled",Treatment and disposal of non-hazardous waste
+922,en,medium,incineration byproducts textile waste,"market for residues, MSWI, waste textile, soiled",Treatment and disposal of non-hazardous waste
+923,en,hard,MSWI bottom ash valorization textile waste fractions post-consumer soiled residues market,"market for residues, MSWI, waste textile, soiled",Treatment and disposal of non-hazardous waste
+924,en,very hard,secondary fibers recovery for composite insulation panels,"market for residues, MSWI, waste textile, soiled",Treatment and disposal of non-hazardous waste
+925,en,easy,biowaste kitchen garden waste,"market for biowaste, kitchen and garden waste",Treatment and disposal of non-hazardous waste
+926,en,medium,organic household waste collection,"market for biowaste, kitchen and garden waste",Treatment and disposal of non-hazardous waste
+927,en,hard,MBT feedstock input streams for OFMSW valorization,"market for biowaste, kitchen and garden waste",Treatment and disposal of non-hazardous waste
+928,en,very hard,organic feedstock for anaerobic digestion systems,"market for biowaste, kitchen and garden waste",Treatment and disposal of non-hazardous waste
+929,en,easy,passenger train transport,"transport, passenger, train, fleet average","Passenger rail transport, interurban"
+930,en,medium,passenger rail transit average,"transport, passenger, train, fleet average","Passenger rail transport, interurban"
+931,en,hard,"rail passenger transport, average rolling stock lifecycle inventory, modal shift emission factors, EN 16258 compliant energy use","transport, passenger, train, fleet average","Passenger rail transport, interurban"
+932,en,very hard,rail-based mass transit systems energy consumption modeling,"transport, passenger, train, fleet average","Passenger rail transport, interurban"
+933,en,easy,petroleum gas onshore,"petroleum and gas production, onshore",Extraction of crude petroleum and natural gas
+934,en,medium,onshore oil and natural gas extraction,"petroleum and gas production, onshore",Extraction of crude petroleum and natural gas
+935,en,hard,upstream hydrocarbon extraction upstream oil and gas production onshore E&P activities crude oil stabilization,"petroleum and gas production, onshore",Extraction of crude petroleum and natural gas
+936,en,very hard,hydrocarbon feedstock supply for petrochemical resin synthesis,"petroleum and gas production, onshore",Extraction of crude petroleum and natural gas
+937,en,easy,ventilation control wiring,"ventilation control and wiring production, central unit","Manufacture of measuring, testing, navigating and control equipment"
+938,en,medium,airflow system wiring manufacturing,"ventilation control and wiring production, central unit","Manufacture of measuring, testing, navigating and control equipment"
+939,en,hard,HVAC control system PCB assembly and low-voltage wiring harness fabrication,"ventilation control and wiring production, central unit","Manufacture of measuring, testing, navigating and control equipment"
+940,en,very hard,smart building HVAC system control modules wiring integration,"ventilation control and wiring production, central unit","Manufacture of measuring, testing, navigating and control equipment"
+941,en,easy,sawmill market,market for sawmill,Construction of other civil engineering projects
+942,en,medium,timber processing facility,market for sawmill,Construction of other civil engineering projects
+943,en,hard,softwood lumber processing unit operations,market for sawmill,Construction of other civil engineering projects
+944,en,very hard,engineered wood panel manufacturing inputs,market for sawmill,Construction of other civil engineering projects
+945,en,easy,lorry 40 ton,"market for lorry, 40 metric ton",Manufacture of motor vehicles
+946,en,medium,heavy-duty truck market,"market for lorry, 40 metric ton",Manufacture of motor vehicles
+947,en,hard,HDV 40t GVW Euro VI chassis manufacturing LCA,"market for lorry, 40 metric ton",Manufacture of motor vehicles
+948,en,very hard,heavy-duty freight transport logistics infrastructure,"market for lorry, 40 metric ton",Manufacture of motor vehicles
+949,en,easy,silencer steel production,"silencer production, steel, DN 315, 50 mm",Manufacture of other general-purpose machinery
+950,en,medium,steel muffler manufacturing DN 315 50 mm,"silencer production, steel, DN 315, 50 mm",Manufacture of other general-purpose machinery
+951,en,hard,"fabrication of steel exhaust silencer DN 315, 50 mm, sheet metal forming, MIG welding, EN 10305-1 steel grade","silencer production, steel, DN 315, 50 mm",Manufacture of other general-purpose machinery
+952,en,very hard,exhaust system noise attenuation components for heavy-duty pipeline infrastructure,"silencer production, steel, DN 315, 50 mm",Manufacture of other general-purpose machinery
+953,en,easy,"2,3-dimethylbutane solvent organic","2,3-dimethylbutane to generic market for solvent, organic",Manufacture of chemicals and chemical products
+954,en,medium,"2,3-dimethylbutane organic solvent distribution","2,3-dimethylbutane to generic market for solvent, organic",Manufacture of chemicals and chemical products
+955,en,hard,"C5-branched alkane solvent distribution to organic solvent market, ecoinvent process","2,3-dimethylbutane to generic market for solvent, organic",Manufacture of chemicals and chemical products
+956,en,very hard,high-purity hydrocarbon solvents for pharmaceutical formulation processes,"2,3-dimethylbutane to generic market for solvent, organic",Manufacture of chemicals and chemical products
+957,en,easy,photovoltaic panel installation roof,"photovoltaic slanted-roof installation, 3kWp, CIS, panel, mounted, on roof",Installation of industrial machinery and equipment
+958,en,medium,solar panel rooftop setup,"photovoltaic slanted-roof installation, 3kWp, CIS, panel, mounted, on roof",Installation of industrial machinery and equipment
+959,en,hard,CIS thin-film PV module installation sloped roof 3 kWp mounting BOS LCA,"photovoltaic slanted-roof installation, 3kWp, CIS, panel, mounted, on roof",Installation of industrial machinery and equipment
+960,en,very hard,building-integrated renewable energy systems for residential power supply,"photovoltaic slanted-roof installation, 3kWp, CIS, panel, mounted, on roof",Installation of industrial machinery and equipment
+961,en,easy,cottonseed organic,"market for cottonseed, organic",Post-harvest crop activities
+962,en,medium,organic cotton seed supply,"market for cottonseed, organic",Post-harvest crop activities
+963,en,hard,GOTS-certified Gossypium spp. seed supply chain organic cultivation system,"market for cottonseed, organic",Post-harvest crop activities
+964,en,very hard,natural fiber sourcing for biodegradable composites in textile manufacturing,"market for cottonseed, organic",Post-harvest crop activities
+965,en,easy,foam glass factory,market for foam glass factory,Construction of other civil engineering projects
+966,en,medium,cellular glass manufacturing plant,market for foam glass factory,Construction of other civil engineering projects
+967,en,hard,foamed glass cellular glass insulation production facility,market for foam glass factory,Construction of other civil engineering projects
+968,en,very hard,thermal insulation materials for cryogenic storage,market for foam glass factory,Construction of other civil engineering projects
+969,en,easy,waste polyethylene recycling,"waste polyethylene, for recycling, unsorted, Recycled Content cut-off",Unknown
+970,en,medium,post-consumer polyethylene recycling,"waste polyethylene, for recycling, unsorted, Recycled Content cut-off",Unknown
+971,en,hard,post-consumer LDPE recycling waste stream cut-off allocation polymer recovery,"waste polyethylene, for recycling, unsorted, Recycled Content cut-off",Unknown
+972,en,very hard,post-consumer plastic feedstock for injection-molded consumer goods,"waste polyethylene, for recycling, unsorted, Recycled Content cut-off",Unknown
+973,en,easy,electricity import KZ,"electricity, high voltage, import from KZ","Electric power generation, transmission and distribution"
+974,en,medium,imported high voltage power Kazakhstan,"electricity, high voltage, import from KZ","Electric power generation, transmission and distribution"
+975,en,hard,HVAC grid import KZ kWh transmission losses high voltage LCI,"electricity, high voltage, import from KZ","Electric power generation, transmission and distribution"
+976,en,very hard,central Asian grid integration for heavy industrial electrification,"electricity, high voltage, import from KZ","Electric power generation, transmission and distribution"
+977,en,easy,bottom ash treatment,"treatment of bottom ash, MSWI, LDPE/Alu in waste juice carton (ambient), post-industrial, slag compartment",Treatment and disposal of non-hazardous waste
+978,en,medium,municipal solid waste incineration slag processing,"treatment of bottom ash, MSWI, LDPE/Alu in waste juice carton (ambient), post-industrial, slag compartment",Treatment and disposal of non-hazardous waste
+979,en,hard,MSWI bottom ash valorization LDPE/Alu composite waste juice carton post-industrial slag compartment ambient stabilization,"treatment of bottom ash, MSWI, LDPE/Alu in waste juice carton (ambient), post-industrial, slag compartment",Treatment and disposal of non-hazardous waste
+980,en,very hard,recycling pathways for composite beverage packaging residues in construction aggregate stabilization,"treatment of bottom ash, MSWI, LDPE/Alu in waste juice carton (ambient), post-industrial, slag compartment",Treatment and disposal of non-hazardous waste
+981,en,easy,chipper electric stationary,"market for chipper, stationary, electric",Manufacture of agricultural and forestry machinery
+982,en,medium,stationary electric wood shredder,"market for chipper, stationary, electric",Manufacture of agricultural and forestry machinery
+983,en,hard,stationary electric wood chipper manufacturing LCIA process,"market for chipper, stationary, electric",Manufacture of agricultural and forestry machinery
+984,en,very hard,biomass size reduction equipment for industrial-scale bioenergy feedstock preparation,"market for chipper, stationary, electric",Manufacture of agricultural and forestry machinery
+985,en,easy,benzyl alcohol production,benzyl alcohol production,Manufacture of basic chemicals
+986,en,medium,phenylmethanol manufacturing,benzyl alcohol production,Manufacture of basic chemicals
+987,en,hard,toluene hydroformylation benzyl alcohol synthesis C7H8 oxidation LCA,benzyl alcohol production,Manufacture of basic chemicals
+988,en,very hard,fragrance intermediate synthesis for fine chemical manufacturing,benzyl alcohol production,Manufacture of basic chemicals
+989,en,easy,concrete production cement,"concrete production, 30MPa, for building construction, for interior use, with cement ZN/D","Manufacture of articles of concrete, cement and plaster"
+990,en,medium,interior structural concrete 30MPa cement mix,"concrete production, 30MPa, for building construction, for interior use, with cement ZN/D","Manufacture of articles of concrete, cement and plaster"
+991,en,hard,C30 concrete mix design interior structural application OPC Zn/D clinker hydration,"concrete production, 30MPa, for building construction, for interior use, with cement ZN/D","Manufacture of articles of concrete, cement and plaster"
+992,en,very hard,load-bearing partition wall materials for residential interiors with moderate compressive strength,"concrete production, 30MPa, for building construction, for interior use, with cement ZN/D","Manufacture of articles of concrete, cement and plaster"
+993,en,easy,bus maintenance market,"market for maintenance, bus",Maintenance and repair of motor vehicles
+994,en,medium,bus upkeep services,"market for maintenance, bus",Maintenance and repair of motor vehicles
+995,en,hard,"scheduled preventive maintenance, urban transit buses, LCA process chain","market for maintenance, bus",Maintenance and repair of motor vehicles
+996,en,very hard,public transit fleet operational reliability interventions,"market for maintenance, bus",Maintenance and repair of motor vehicles
+997,en,easy,maleic anhydride,market for maleic anhydride,Manufacture of basic chemicals
+998,en,medium,maleic acid anhydride supply,market for maleic anhydride,Manufacture of basic chemicals
+999,en,hard,C4H2O3 phthalic anhydride intermediate synthesis petrochemical route,market for maleic anhydride,Manufacture of basic chemicals
+1000,en,very hard,unsaturated polyester resin synthesis for fiberglass-reinforced composites,market for maleic anhydride,Manufacture of basic chemicals

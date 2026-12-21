@@ -1,0 +1,17 @@
+# Editors
+.vscode/
+
+# Mac/OSX
+.DS_Store
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+.venv
+data/*
+!data/benchmarks/
+.env
+uv.lock
+eval/__pycache__/run.cpython-312.pyc

@@ -1,0 +1,29 @@
+[project]
+name = "green-graph"
+version = "0.3.0"
+description = "GraphRAG system for querying EcoInvent activities via Neo4j"
+requires-python = ">=3.10"
+dependencies = [
+    "brightway25",
+    "neo4j",
+    "neo4j-graphrag>=1.13.1",
+    "streamlit",
+    "langchain",
+    "langchain-openai",
+    "langchain-ollama",
+    "pandas",
+    "requests",
+    "python-dotenv",
+    "numpy",
+    "tqdm",
+    "beautifulsoup4",
+    "lxml",
+    "selenium",
+    "webdriver-manager",
+    "openai",
+    "ollama",
+    "sentence-transformers",
+]
+
+[dependency-groups]
+dev = []
