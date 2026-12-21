@@ -1,5 +1,7 @@
 # GreenGraph
 
+Code for the *Journal of Cleaner Production* article on knowledge-graph–driven semantic search of life cycle inventory databases.
+
 A GraphRAG system for querying EcoInvent 3.11 activities via Neo4j, benchmarked against EcoQuery.
 
 ## Prerequisites
@@ -160,10 +162,14 @@ results list ecoinvent activity names only.
 
 ## Citation
 
-If you use GreenGraph, please cite:
+GreenGraph is described in our article in the
+[*Journal of Cleaner Production*](https://www.sciencedirect.com/journal/journal-of-cleaner-production).
+If you use it, please cite:
 
+> Cadena, E., Reif, L., Walter, G., Rodríguez, O., Kampker, A., Backes, J. G. (2026).
 > Advancing Environmental Assessment through Knowledge-Graph–Driven Semantic Search of
-> Life Cycle Inventory Databases. *Journal of Cleaner Production* (2026).
+> Life Cycle Inventory Databases. *Journal of Cleaner Production*.
+> DOI: forthcoming.
 
 ## License
 
